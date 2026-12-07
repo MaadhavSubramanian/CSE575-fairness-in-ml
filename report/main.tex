@@ -30,7 +30,7 @@
 \maketitle
 
 \begin{abstract}
-Classifiers trained on historical decisions can reproduce the unfairness in those decisions, even when the protected attribute is removed from the inputs. We measure this unfairness for logistic regression and Naive Bayes on the Adult Census Income and Statlog German Credit datasets, and we study how to reduce it. We rank features by how strongly they influence the gap in positive prediction rates between groups, and then apply quantile repair only to the three highest-ranked features. Averaged over 10 random splits, this targeted repair keeps accuracy at least as high as repairing every feature in 7 of 8 settings. On Adult it also lowers the equalized odds gap relative to the baseline in 3 of 4 settings. No mitigation method is best everywhere, and the differences on German Credit are small compared with the variation between splits.
+Classifiers trained on historical decisions can reproduce the unfairness in those decisions, even when the protected attribute is removed from the inputs. We measure this unfairness for logistic regression and Naive Bayes on the Adult Census Income and Statlog German Credit datasets, and we study how to reduce it. We rank features by how strongly they influence the gap in positive prediction rates between groups, and then apply quantile repair only to the three highest-ranked features. Averaged over 10 random splits, this targeted repair keeps accuracy at least as high as repairing every feature in 7 of 8 settings. On Adult it lowers the equalized odds gap relative to the baseline in 2 of 4 settings, by a large margin for one of them. No mitigation method is best everywhere, and the differences on German Credit are small compared with the variation between splits.
 \end{abstract}
 
 \section{Introduction}
@@ -53,7 +53,7 @@ A natural first idea is to delete the protected attribute, such as sex or race, 
 Full feature repair changes every input so that the groups look alike. This can remove information that is useful for prediction, including information in features that contribute little to the disparity. This suggests a simple question: \emph{if we first find the features that drive the group gap, can we repair only those and lose less accuracy?}
 
 \subsection{Methods and results in brief}
-We train logistic regression and Naive Bayes classifiers on two datasets, with two protected attributes each. We measure fairness with the disparate impact ratio, the selection rate gap, and the equalized odds gap. We compare an unmitigated baseline, reweighing, full quantile repair, and our targeted repair of the top three proxy features. Targeted repair matched or exceeded the accuracy of full repair in 7 of 8 settings. In a sweep over the number of repaired features on Adult, repairing the top-ranked proxies gave a higher disparate impact ratio than repairing the same number of random features at 43 of 44 points.
+We train logistic regression and Naive Bayes classifiers on two datasets, with two protected attributes each. We measure fairness with the disparate impact ratio, the selection rate gap, and the equalized odds gap. We compare an unmitigated baseline, reweighing, full quantile repair, and our targeted repair of the top three proxy features. Targeted repair matched or exceeded the accuracy of full repair in 7 of 8 settings. In a sweep over the number of repaired features on Adult, repairing the top-ranked proxies gave a higher disparate impact ratio than repairing the same number of random features at 38 of 44 points.
 
 \subsection{Our contributions}
 \begin{itemize}[leftmargin=*]
@@ -122,37 +122,26 @@ Before training any model, we compare how often each group has the favorable lab
   \centering
   \caption{Rate of the favorable label by group, before any model is trained. The ratio is the lower rate divided by the higher rate.}
   \label{tab:labels}
-  \begin{tabular}{llllc}
-    \toprule
-    Dataset & Attribute & Disadvantaged group & Advantaged group & Ratio \\
-    \midrule
-    Adult Census  & Sex  & Female: 10.9\%    & Male: 30.4\%   & 0.360 \\
-    Adult Census  & Race & Non-White: 15.3\% & White: 25.4\%  & 0.601 \\
-    German Credit & Sex  & Female: 64.8\%    & Male: 72.3\%   & 0.897 \\
-    German Credit & Age  & Under 25: 59.1\%  & 25+: 71.9\%    & 0.821 \\
-    \bottomrule
-  \end{tabular}
+  \input{tables/labels}
 \end{table}
 
 \section{Methodology}
 
 \subsection{Preprocessing}
-We removed the protected attributes from the model inputs, filled in missing values, scaled the numerical features, and one-hot encoded the categorical features. This leaves 12 original features for Adult and 18 for German Credit. Throughout, a ``feature'' means one of these original attributes, so shuffling or repairing a categorical feature refers to the attribute as a whole and not to a single one-hot column.
-% CONFIRM against the code: imputation strategy, train/test split ratio, stratification, hyperparameters.
+We removed the protected attributes from the model inputs, standardized the numerical features, and one-hot encoded the categorical features. Missing values were filled with the training median (numerical) or most frequent training value (categorical). Each split uses $70\%$ of the data for training and $30\%$ for testing, stratified by the label, and every statistic used in preprocessing or repair is computed on the training part only. This leaves 12 original features for Adult and 18 for German Credit. Throughout, a ``feature'' means one of these original attributes, so shuffling or repairing a categorical feature refers to the attribute as a whole and not to a single one-hot column.
 
 \subsection{Classifiers}
 \textbf{Logistic regression} models the probability of the favorable outcome as
 \begin{equation}
   \Pr(Y = 1 \mid \x) = \sigma(\w^{\top}\x + b), \qquad \sigma(z) = \frac{1}{1 + e^{-z}},
 \end{equation}
-where $\w$ and $b$ are fit by minimizing the (regularized) negative log-likelihood. We predict $\Yhat = 1$ when the estimated probability is high enough, by default above $1/2$. The model is discriminative and linear in the encoded features.
+where $\w$ and $b$ are fit by minimizing the (regularized) negative log-likelihood. We use $L_2$ regularization with scikit-learn's default strength and predict $\Yhat = 1$ when the estimated probability is above $1/2$. The model is discriminative and linear in the encoded features.
 
 \textbf{Naive Bayes} is a generative model that assumes the features are conditionally independent given the label. Because our inputs mix two types of features, we use a Gaussian model for the numerical features and a multinomial model for the encoded categorical features:
 \begin{equation}
   \Pr(Y = y \mid \x) \;\propto\; \Pr(Y = y) \prod_{j \in \mathcal{N}} \mathcal{N}\!\bigl(x_j;\, \mu_{jy}, \sigma^2_{jy}\bigr) \prod_{k \in \mathcal{C}} \theta_{ky}^{\,x_k} ,
 \end{equation}
-where $\mathcal{N}$ indexes the numerical features, $\mathcal{C}$ indexes the one-hot columns, and $\theta_{ky}$ is the smoothed probability of column $k$ under class $y$.
-% CONFIRM against the code: how the Gaussian and multinomial parts are combined.
+where $\mathcal{N}$ indexes the numerical features, $\mathcal{C}$ indexes the one-hot columns, and $\theta_{ky}$ is the smoothed probability of column $k$ under class $y$. In code, we add the joint log-likelihoods of the two fitted models and subtract $\log \Pr(Y=y)$ once, since both of them include the class prior.
 
 We chose these two classifiers because they are standard, fast to train, and differ in their assumptions. Differences between their results show how much fairness depends on the model and not only on the data.
 
@@ -169,8 +158,9 @@ The disparate impact remover of Feldman et al.\ \cite{feldman} changes feature v
   \tilde{x} = F_{j,\mathrm{med}}^{-1}(q), \qquad
   F_{j,\mathrm{med}}^{-1}(q) = \operatorname*{median}_{g}\, F_{j,g}^{-1}(q).
 \end{equation}
-The ranking of individuals within each group is preserved, while the group distributions become (approximately) identical. In \emph{full repair} this is applied to all input features. This removes much of the proxy information, but it may also remove information that is useful for prediction.
-% CONFIRM against the code: how categorical features are repaired, and whether test data is repaired with training quantiles.
+The ranking of individuals within each group is preserved, while the group distributions become approximately identical (exact equality is not possible when many values are tied). We estimate $F_{j,g}$ from the training data and apply the same mapping to the test data.
+
+Quantiles are not defined for unordered categories, so for categorical features we repair the category frequencies instead. Let $p_g(c)$ be the training frequency of category $c$ in group $g$, and $p^{*}(c)$ the average of the two group frequencies. A member of group $g$ in an over-represented category $c$ is moved, with probability $\bigl(p_g(c) - p^{*}(c)\bigr) / p_g(c)$, to an under-represented category chosen in proportion to its shortfall. Both groups then have frequencies $p^{*}$ in expectation. In \emph{full repair} every input feature is repaired. This removes much of the proxy information, but it may also remove information that is useful for prediction.
 
 \subsection{Our method: targeted repair}
 Targeted repair has three steps.
@@ -179,17 +169,16 @@ Targeted repair has three steps.
 \begin{equation}
   I_j = \mathbb{E}_{\pi}\, \Bigl\lvert \Delta_{\mathrm{SR}}\bigl(f; D_{\pi(j)}\bigr) - \Delta_{\mathrm{SR}}(f; D) \Bigr\rvert ,
 \end{equation}
-where $D_{\pi(j)}$ is the data with column $j$ permuted by $\pi$. This follows the intervention idea of QII \cite{datta}, with a group disparity as the quantity of interest. A large $I_j$ means that the gap between groups depends strongly on feature $j$.
+where $D_{\pi(j)}$ is the data with column $j$ permuted by $\pi$. This follows the intervention idea of QII \cite{datta}, with a group disparity as the quantity of interest. A large $I_j$ means that the gap between groups depends strongly on feature $j$. We estimate $I_j$ on the training data with 10 shuffles per feature, so the test data play no part in choosing which features to repair.
 
 \textbf{Step 2: rank and repair.} We sort the features by $I_j$ and apply quantile repair to the top $k$ features only. We use $k = 3$ by default and leave all other features unchanged.
 
 \textbf{Step 3: retrain and evaluate.} We retrain the classifier on the repaired data and compare its accuracy and fairness with the baseline, reweighing, and full repair.
 
 The ranking depends on the classifier and on the protected attribute, so each of the experimental settings can repair a different set of features. The parameter $k$ interpolates between the baseline ($k = 0$) and full repair ($k$ equal to the number of features).
-% CONFIRM against the code: whether influence is computed on training or test data, and how many shuffles are used.
 
 \subsection{Experimental design}
-We run $2$ datasets $\times$ $2$ classifiers $\times$ $2$ protected attributes per dataset, for $8$ experimental settings. Each setting is evaluated with the four methods, and results are averaged over $10$ random train/test splits to reduce variability. Error bars show one standard deviation across splits.
+We run $2$ datasets $\times$ $2$ classifiers $\times$ $2$ protected attributes per dataset, for $8$ experimental settings. Each setting is evaluated with the four methods, and results are averaged over $10$ random train/test splits to reduce variability. Reported values are test set values unless stated otherwise, and error bars show one standard deviation across splits.
 
 We also run a \emph{repair sweep}. For each $k$ from $0$ to the total number of features, we compare repairing the top-$k$ proxies with repairing $k$ randomly chosen features. The two strategies coincide at both ends of the range. Any difference in between is due to which features were chosen, so this isolates the value of the ranking.
 
@@ -217,24 +206,10 @@ Figures~\ref{fig:proxy-adult} and~\ref{fig:proxy-german} show the highest-ranked
   \caption{Top three proxy features by mean influence in each setting (LR = logistic regression, NB = Naive Bayes).}
   \label{tab:top3}
   \small
-  \begin{tabular}{lllll}
-    \toprule
-    Dataset, attribute & Model & First & Second & Third \\
-    \midrule
-    Adult, sex   & LR & marital status   & hours per week    & occupation \\
-    Adult, sex   & NB & relationship     & marital status    & education \\
-    Adult, race  & LR & marital status   & occupation        & age \\
-    Adult, race  & NB & capital gain     & relationship      & marital status \\
-    \midrule
-    German, sex  & LR & employment since & checking account  & duration (months) \\
-    German, sex  & NB & credit amount    & checking account  & housing \\
-    German, age  & LR & checking account & housing           & credit history \\
-    German, age  & NB & housing          & employment since  & checking account \\
-    \bottomrule
-  \end{tabular}
+  \input{tables/top3}
 \end{table}
 
-On Adult, marital status and relationship are highly influential. For logistic regression on sex, marital status stands far above every other feature: its influence is about $0.12$, while no other feature exceeds about $0.025$. Naive Bayes spreads the influence more evenly, with several features at similar levels. One likely reason is that Naive Bayes counts correlated features as independent pieces of evidence, so no single one of them is solely responsible for the gap.
+On Adult, marital status and relationship are highly influential. For logistic regression on sex, marital status stands far above every other feature: its influence is about $0.12$, while no other feature exceeds about $0.02$. Naive Bayes spreads the influence more evenly, with several features at similar levels. One likely reason is that Naive Bayes counts correlated features as independent pieces of evidence, so no single one of them is solely responsible for the gap.
 
 On German Credit, checking account status, housing, and employment stand out. However, the error bars are large relative to the differences between features, so the exact order should not be over-interpreted. Overall, the rankings vary across classifiers and protected attributes. There is no single list of ``proxy features'' for a dataset; it depends on which disparity and which model are being examined.
 
@@ -243,27 +218,11 @@ Table~\ref{tab:main} and Figures~\ref{fig:trade-adult} and~\ref{fig:trade-german
 
 \begin{table}[htbp]
   \centering
-  \caption{Test accuracy and equalized odds gap, averaged over 10 splits. Values are read from the result charts (Figures~\ref{fig:trade-adult} and~\ref{fig:trade-german}) and are therefore approximate. Higher accuracy and lower gap are better.}
+  \caption{Test accuracy and equalized odds gap, averaged over 10 splits. Higher accuracy and lower gap are better.}
   \label{tab:main}
   \small
   \setlength{\tabcolsep}{4.5pt}
-  \begin{tabular}{llcccccccc}
-    \toprule
-    & & \multicolumn{4}{c}{Accuracy} & \multicolumn{4}{c}{Equalized odds gap} \\
-    \cmidrule(lr){3-6} \cmidrule(lr){7-10}
-    Setting & Model & Base & Rew. & Full & Targ. & Base & Rew. & Full & Targ. \\
-    \midrule
-    Adult, sex  & LR & 0.849 & 0.843 & 0.841 & 0.848 & 0.11 & 0.13 & 0.14 & 0.12 \\
-    Adult, sex  & NB & 0.828 & 0.825 & 0.810 & 0.808 & 0.10 & 0.04 & 0.10 & 0.03 \\
-    Adult, race & LR & 0.849 & 0.848 & 0.848 & 0.849 & 0.06 & 0.04 & 0.12 & 0.03 \\
-    Adult, race & NB & 0.828 & 0.828 & 0.823 & 0.828 & 0.04 & 0.03 & 0.09 & 0.03 \\
-    \midrule
-    German, sex & LR & 0.761 & 0.760 & 0.756 & 0.760 & 0.11 & 0.11 & 0.14 & 0.12 \\
-    German, sex & NB & 0.756 & 0.757 & 0.751 & 0.757 & 0.12 & 0.13 & 0.14 & 0.14 \\
-    German, age & LR & 0.761 & 0.760 & 0.756 & 0.758 & 0.24 & 0.24 & 0.25 & 0.19 \\
-    German, age & NB & 0.756 & 0.759 & 0.752 & 0.752 & 0.22 & 0.20 & 0.18 & 0.18 \\
-    \bottomrule
-  \end{tabular}
+  \input{tables/accuracy_eo}
 \end{table}
 
 \begin{figure}[htbp]
@@ -280,39 +239,25 @@ Table~\ref{tab:main} and Figures~\ref{fig:trade-adult} and~\ref{fig:trade-german
   \label{fig:trade-german}
 \end{figure}
 
-\textbf{Accuracy.} Targeted repair maintained equal or higher accuracy than full repair in 7 of the 8 settings. The exception is Naive Bayes on Adult with sex, where targeted repair is slightly lower ($0.808$ against $0.810$). The accuracy differences are mostly small: apart from that Naive Bayes setting, where both repair methods lose about two points, all methods are within about one point of the baseline.
+\textbf{Accuracy.} Targeted repair maintained equal or higher accuracy than full repair in 7 of the 8 settings. The exception is Naive Bayes on Adult with sex ($0.809$ against $0.812$), which is also the only setting where targeted repair loses more than one point against the baseline. Full repair is more costly: for logistic regression on Adult with sex, accuracy falls from $0.851$ to $0.824$.
 
-\textbf{Equalized odds on Adult.} Targeted repair reduced the gap relative to the baseline in 3 of 4 settings. The clearest improvement is Naive Bayes on sex, where the gap falls from about $0.10$ to $0.03$, at a cost of about two points of accuracy. For logistic regression on race it falls from about $0.06$ to $0.03$ with no loss of accuracy. For Naive Bayes on race the baseline gap is already small and the change is negligible. The exception is logistic regression on sex, where the gap rises slightly from about $0.11$ to $0.12$.
+\textbf{Equalized odds on Adult.} Targeted repair reduced the gap relative to the baseline in 2 of 4 settings. The clearest improvement is Naive Bayes on sex, where the gap falls from $0.093$ to $0.023$, at a cost of about two points of accuracy. For logistic regression on race it falls from $0.045$ to $0.027$ with almost no loss of accuracy. For logistic regression on sex the gap is essentially unchanged ($0.102$ to $0.105$), and for Naive Bayes on race it rises slightly ($0.027$ to $0.034$), a change within the variation between splits.
 
-\textbf{Full repair can worsen equalized odds.} On Adult with race, full repair roughly doubles the gap or more for both classifiers, even though it increases the disparate impact ratio (Section~\ref{sec:sweep}). This is the tension between the two kinds of metric in practice. Quantile repair is designed to make the groups' inputs, and therefore their selection rates, more alike. It does not look at the labels, so nothing forces the error rates to become more equal.
+\textbf{Full repair can worsen equalized odds.} On Adult with race, full repair more than doubles the gap for both classifiers, even though it increases the disparate impact ratio (Section~\ref{sec:sweep}). This is the tension between the two kinds of metric in practice. Quantile repair is designed to make the groups' inputs, and therefore their selection rates, more alike. It does not look at the labels, so nothing forces the error rates to become more equal.
 
 \textbf{Reweighing.} Reweighing helps clearly for Naive Bayes on sex and for logistic regression on race, with little accuracy cost. For logistic regression on sex it slightly increases the gap. Because it leaves the features untouched, its effect depends on how much the classifier relies on the label imbalance as opposed to the proxies.
 
-\textbf{German Credit.} The four methods are hard to distinguish. The standard deviations are much larger than the differences between means, in both accuracy and the equalized odds gap. With $1{,}000$ records, the test set is small, and the group-and-label cells used to estimate $\mathrm{TPR}_g$ and $\mathrm{FPR}_g$ are smaller still. We therefore do not claim that any method is better on this dataset. The largest apparent gain, logistic regression on age (about $0.24$ to $0.19$), is also well within the variation between splits.
+\textbf{German Credit.} The four methods are hard to distinguish. The standard deviations are as large as or larger than the differences between means, in both accuracy and the equalized odds gap. With $1{,}000$ records, the test set is small, and the group-and-label cells used to estimate $\mathrm{TPR}_g$ and $\mathrm{FPR}_g$ are smaller still. We therefore do not claim that any method is better on this dataset. The largest apparent gain of targeted repair, Naive Bayes on age ($0.163$ to $0.136$), is well within the variation between splits.
 
 \subsection{Does it matter which features we repair?}
 \label{sec:sweep}
-Figures~\ref{fig:sweep-adult} and~\ref{fig:sweep-german} show the disparate impact ratio as the number of repaired features grows, and Table~\ref{tab:di} gives the values at three points.
+Figures~\ref{fig:sweep-adult} and~\ref{fig:sweep-german} show the disparate impact ratio as the number of repaired features grows, and Table~\ref{tab:di} compares the four methods.
 
 \begin{table}[htbp]
   \centering
-  \caption{Disparate impact ratio of the predictions with no repair ($k=0$), targeted repair ($k=3$), and full repair. Values are read from the sweep charts and are approximate. Higher is fairer.}
+  \caption{Test disparate impact ratio of the predictions, averaged over 10 splits. Targeted repair uses $k=3$. Higher is fairer.}
   \label{tab:di}
-  \begin{tabular}{llccc}
-    \toprule
-    Setting & Model & Baseline & Targeted ($k=3$) & Full repair \\
-    \midrule
-    Adult, sex  & LR & 0.29 & 0.33 & 0.58 \\
-    Adult, sex  & NB & 0.35 & 0.52 & 0.92 \\
-    Adult, race & LR & 0.57 & 0.68 & 0.87 \\
-    Adult, race & NB & 0.64 & 0.79 & 0.94 \\
-    \midrule
-    German, sex & LR & 0.93 & 0.95 & 0.94 \\
-    German, sex & NB & 0.93 & 0.92 & 0.93 \\
-    German, age & LR & 0.86 & 0.90 & 0.92 \\
-    German, age & NB & 0.83 & 0.88 & 0.92 \\
-    \bottomrule
-  \end{tabular}
+  \input{tables/disparate_impact}
 \end{table}
 
 \begin{figure}[htbp]
@@ -329,16 +274,29 @@ Figures~\ref{fig:sweep-adult} and~\ref{fig:sweep-german} show the disparate impa
   \label{fig:sweep-german}
 \end{figure}
 
-\textbf{Ranking beats random selection on Adult.} Repairing the top-ranked features gave a higher disparate impact ratio than repairing the same number of random features at 43 of 44 intermediate points ($k = 1, \dots, 11$ in four settings). This is the strongest evidence that the influence ranking finds features that matter for the disparity. Repairing more features also generally improves the ratio.
+\textbf{Ranking usually beats random selection on Adult.} Repairing the top-ranked features gave a higher disparate impact ratio than repairing the same number of random features at 38 of 44 intermediate points ($k = 1, \dots, 11$ in four settings). Five of the six exceptions are logistic regression on sex with $k \le 5$, and the sixth is logistic regression on race with $k = 1$. This is good evidence that the influence ranking finds features that matter for the disparity, but also that for some models a few repaired features are not enough, because the remaining proxies still carry the same information.
 
-\textbf{Three features are not enough for parity.} The baseline ratios on Adult are all below $0.8$, and for sex the baseline models are even more unequal than the labels themselves ($0.29$ and $0.35$, against $0.360$ in Table~\ref{tab:labels}). Targeted repair with $k = 3$ moves the ratio in the right direction in all four Adult settings, but none of them reaches $0.8$; Naive Bayes on race comes closest at about $0.79$. Full repair passes the threshold in three of the four, the exception being logistic regression on sex. So $k$ is a real trade-off: a small $k$ changes little of the data, but removes only part of the disparity.
+\textbf{Three features are often not enough for parity.} The baseline ratios on Adult are all below $0.8$, and for logistic regression on sex the model is even more unequal than the labels themselves ($0.30$ against $0.360$ in Table~\ref{tab:labels}). Targeted repair raises the ratio in three of the four Adult settings, but only Naive Bayes on race passes $0.8$ (at $0.82$). Logistic regression on sex does not move at all ($0.30$). Full repair passes the threshold in three of the four, the exception again being logistic regression on sex ($0.77$). Reweighing, which changes no features, nearly doubles the ratio in that hardest setting ($0.30$ to $0.58$), although it worsens the equalized odds gap there.
 
-\textbf{German Credit is inconclusive.} The baseline ratios are already above $0.8$, the curves for ranked and random selection cross repeatedly, and their uncertainty bands overlap almost completely.
+\textbf{German Credit is inconclusive.} The baseline ratios are already above $0.8$. Ranked selection is ahead of random selection at 47 of 68 intermediate points, but the differences are small compared with the spread between splits.
+
+\subsection{Does fairness on the training data carry over to test data?}
+Table~\ref{tab:traintest} averages the equalized odds gap over the four settings of each dataset. On Adult the training and test gaps are close for every method. On German Credit the test gaps are much larger than the training gaps, roughly double for the baseline. A fairness measurement taken on a small training set can therefore be very optimistic, and fairness should be reported on held-out data.
+
+\begin{table}[htbp]
+  \centering
+  \caption{Equalized odds gap on training and test data, averaged over the four settings of each dataset and 10 splits.}
+  \label{tab:traintest}
+  \input{tables/train_test}
+\end{table}
+
+\subsection{Differences from our class presentation}
+All numbers in this report are produced by the code in our repository. Some differ from those shown in our class presentation. The label rates and the 7 of 8 accuracy comparison are unchanged. On Adult, targeted repair lowers the equalized odds gap in 2 of 4 settings rather than 3 of 4, and ranked selection beats random selection at 38 of 44 points rather than 43 of 44.
 
 \subsection{Summary of observations}
 \begin{itemize}[leftmargin=*]
   \item Removing the protected attribute does not remove the disparity; other features carry it.
-  \item The influence ranking is informative on Adult, where the data are plentiful.
+  \item The influence ranking is usually informative on Adult, where the data are plentiful.
   \item Targeted repair usually preserves accuracy better than full repair, but gives a smaller gain in disparate impact.
   \item A gain in one fairness metric does not imply a gain in another.
   \item No mitigation method is consistently best across all settings.
@@ -347,7 +305,7 @@ Figures~\ref{fig:sweep-adult} and~\ref{fig:sweep-german} show the disparate impa
 \section{Conclusions and Future Work}
 
 \subsection{Main contributions}
-We audited logistic regression and Naive Bayes on two benchmark datasets and developed targeted repair, which ranks features by their influence on the group gap and repairs only the most influential ones. Targeted repair can improve fairness while preserving predictive accuracy, particularly on Adult, and the ranked choice of features clearly outperforms a random choice there.
+We audited logistic regression and Naive Bayes on two benchmark datasets and developed targeted repair, which ranks features by their influence on the group gap and repairs only the most influential ones. Targeted repair can improve fairness while preserving predictive accuracy, particularly on Adult, and the ranked choice of features usually outperforms a random choice there. The benefit is not uniform: for logistic regression on sex, repairing three features had no measurable effect.
 
 \subsection{Lessons learned}
 \begin{itemize}[leftmargin=*]

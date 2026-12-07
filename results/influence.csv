@@ -1,0 +1,1201 @@
+dataset,model,attribute,split,feature,influence
+Adult,Logistic regression,sex,0,age,0.012841299726345193
+Adult,Logistic regression,sex,0,workclass,0.0007146381707486438
+Adult,Logistic regression,sex,0,fnlwgt,0.0005782568640799457
+Adult,Logistic regression,sex,0,education,0.000990114428027794
+Adult,Logistic regression,sex,0,education-num,0.011404617156450863
+Adult,Logistic regression,sex,0,marital-status,0.11849229222981675
+Adult,Logistic regression,sex,0,occupation,0.02065402146247067
+Adult,Logistic regression,sex,0,relationship,0.004601776426999912
+Adult,Logistic regression,sex,0,capital-gain,0.00688051153310279
+Adult,Logistic regression,sex,0,capital-loss,0.0024218846601506915
+Adult,Logistic regression,sex,0,hours-per-week,0.023163883279418936
+Adult,Logistic regression,sex,0,native-country,0.0011662989409592234
+Adult,Logistic regression,sex,1,age,0.014740235469392803
+Adult,Logistic regression,sex,1,workclass,0.0017323563353742577
+Adult,Logistic regression,sex,1,fnlwgt,0.0007376215002817016
+Adult,Logistic regression,sex,1,education,0.0011254826690491548
+Adult,Logistic regression,sex,1,education-num,0.013752837184559285
+Adult,Logistic regression,sex,1,marital-status,0.12210624920314639
+Adult,Logistic regression,sex,1,occupation,0.01995643976326914
+Adult,Logistic regression,sex,1,relationship,0.003990807130472604
+Adult,Logistic regression,sex,1,capital-gain,0.00960591676691831
+Adult,Logistic regression,sex,1,capital-loss,0.0030912036428915267
+Adult,Logistic regression,sex,1,hours-per-week,0.022860042515574913
+Adult,Logistic regression,sex,1,native-country,0.0017565008304636781
+Adult,Logistic regression,sex,2,age,0.012820346709088895
+Adult,Logistic regression,sex,2,workclass,0.0006180197854846858
+Adult,Logistic regression,sex,2,fnlwgt,0.0006052045715505717
+Adult,Logistic regression,sex,2,education,0.0008985816256236123
+Adult,Logistic regression,sex,2,education-num,0.012970891449102137
+Adult,Logistic regression,sex,2,marital-status,0.11095779757135127
+Adult,Logistic regression,sex,2,occupation,0.01841966829240808
+Adult,Logistic regression,sex,2,relationship,0.001732459376802145
+Adult,Logistic regression,sex,2,capital-gain,0.009964743821743593
+Adult,Logistic regression,sex,2,capital-loss,0.0016215851322419871
+Adult,Logistic regression,sex,2,hours-per-week,0.021714020216190278
+Adult,Logistic regression,sex,2,native-country,0.0017146989988662876
+Adult,Logistic regression,sex,3,age,0.014681253841156008
+Adult,Logistic regression,sex,3,workclass,0.000619571259277224
+Adult,Logistic regression,sex,3,fnlwgt,0.0005616763924986224
+Adult,Logistic regression,sex,3,education,0.0006044940683508831
+Adult,Logistic regression,sex,3,education-num,0.014127848640961723
+Adult,Logistic regression,sex,3,marital-status,0.11824720588531265
+Adult,Logistic regression,sex,3,occupation,0.020808545754909806
+Adult,Logistic regression,sex,3,relationship,0.0027633819599029164
+Adult,Logistic regression,sex,3,capital-gain,0.008186552433827043
+Adult,Logistic regression,sex,3,capital-loss,0.0015874476648473663
+Adult,Logistic regression,sex,3,hours-per-week,0.024029914785959124
+Adult,Logistic regression,sex,3,native-country,0.0025750311187421743
+Adult,Logistic regression,sex,4,age,0.012183733619727414
+Adult,Logistic regression,sex,4,workclass,0.0021543876013255274
+Adult,Logistic regression,sex,4,fnlwgt,0.0005654896062096182
+Adult,Logistic regression,sex,4,education,0.002031929904215643
+Adult,Logistic regression,sex,4,education-num,0.011252653446663518
+Adult,Logistic regression,sex,4,marital-status,0.10626357787433963
+Adult,Logistic regression,sex,4,occupation,0.01917916285697829
+Adult,Logistic regression,sex,4,relationship,0.0012601068270579525
+Adult,Logistic regression,sex,4,capital-gain,0.0056363743802124
+Adult,Logistic regression,sex,4,capital-loss,0.0027193094975779346
+Adult,Logistic regression,sex,4,hours-per-week,0.02219179070743823
+Adult,Logistic regression,sex,4,native-country,0.0008266712589122205
+Adult,Logistic regression,sex,5,age,0.013129818183757086
+Adult,Logistic regression,sex,5,workclass,0.0008299356281587178
+Adult,Logistic regression,sex,5,fnlwgt,0.0005170490533260213
+Adult,Logistic regression,sex,5,education,0.0006888720933695164
+Adult,Logistic regression,sex,5,education-num,0.011112844986515463
+Adult,Logistic regression,sex,5,marital-status,0.1193613698594134
+Adult,Logistic regression,sex,5,occupation,0.020341534563995952
+Adult,Logistic regression,sex,5,relationship,0.010419875098159396
+Adult,Logistic regression,sex,5,capital-gain,0.00886935836817924
+Adult,Logistic regression,sex,5,capital-loss,0.0015102996172965705
+Adult,Logistic regression,sex,5,hours-per-week,0.02072511263573313
+Adult,Logistic regression,sex,5,native-country,0.0011288323671742734
+Adult,Logistic regression,sex,6,age,0.011729366511818157
+Adult,Logistic regression,sex,6,workclass,0.0005320374579776993
+Adult,Logistic regression,sex,6,fnlwgt,0.0011082104605398212
+Adult,Logistic regression,sex,6,education,0.0018740086377379173
+Adult,Logistic regression,sex,6,education-num,0.008919636125929987
+Adult,Logistic regression,sex,6,marital-status,0.10640370975559481
+Adult,Logistic regression,sex,6,occupation,0.017976123322514734
+Adult,Logistic regression,sex,6,relationship,0.003600416634767101
+Adult,Logistic regression,sex,6,capital-gain,0.009047248425090354
+Adult,Logistic regression,sex,6,capital-loss,0.0015870595945670835
+Adult,Logistic regression,sex,6,hours-per-week,0.019491186526631035
+Adult,Logistic regression,sex,6,native-country,0.0011458975030394114
+Adult,Logistic regression,sex,7,age,0.012324938254828482
+Adult,Logistic regression,sex,7,workclass,0.0005091017555650084
+Adult,Logistic regression,sex,7,fnlwgt,0.0005222180546494342
+Adult,Logistic regression,sex,7,education,0.000650069712476778
+Adult,Logistic regression,sex,7,education-num,0.013645243031506285
+Adult,Logistic regression,sex,7,marital-status,0.11319376702128008
+Adult,Logistic regression,sex,7,occupation,0.013851478182602364
+Adult,Logistic regression,sex,7,relationship,0.006175415757754455
+Adult,Logistic regression,sex,7,capital-gain,0.009201663300639049
+Adult,Logistic regression,sex,7,capital-loss,0.0020776398010750262
+Adult,Logistic regression,sex,7,hours-per-week,0.01971300137113913
+Adult,Logistic regression,sex,7,native-country,0.002020147710796924
+Adult,Logistic regression,sex,8,age,0.014554417394491698
+Adult,Logistic regression,sex,8,workclass,0.0009367516484562688
+Adult,Logistic regression,sex,8,fnlwgt,0.000862561197203765
+Adult,Logistic regression,sex,8,education,0.0010583667030699961
+Adult,Logistic regression,sex,8,education-num,0.0143293463828018
+Adult,Logistic regression,sex,8,marital-status,0.12240638678471334
+Adult,Logistic regression,sex,8,occupation,0.019974473917416434
+Adult,Logistic regression,sex,8,relationship,0.0023008104922154935
+Adult,Logistic regression,sex,8,capital-gain,0.0065689450595855375
+Adult,Logistic regression,sex,8,capital-loss,0.0016407668739973568
+Adult,Logistic regression,sex,8,hours-per-week,0.02468719846521465
+Adult,Logistic regression,sex,8,native-country,0.001440019724770536
+Adult,Logistic regression,sex,9,age,0.01238806381403296
+Adult,Logistic regression,sex,9,workclass,0.0011028011144683936
+Adult,Logistic regression,sex,9,fnlwgt,0.0007957742308644711
+Adult,Logistic regression,sex,9,education,0.0019297281957743662
+Adult,Logistic regression,sex,9,education-num,0.011114505636959798
+Adult,Logistic regression,sex,9,marital-status,0.11669727984686196
+Adult,Logistic regression,sex,9,occupation,0.019299307263081843
+Adult,Logistic regression,sex,9,relationship,0.007567658632233368
+Adult,Logistic regression,sex,9,capital-gain,0.008624111324041853
+Adult,Logistic regression,sex,9,capital-loss,0.002314275240938282
+Adult,Logistic regression,sex,9,hours-per-week,0.022649921300273466
+Adult,Logistic regression,sex,9,native-country,0.0014784547794534503
+Adult,Naive Bayes,sex,0,age,0.01396099355426383
+Adult,Naive Bayes,sex,0,workclass,0.0037852551250883966
+Adult,Naive Bayes,sex,0,fnlwgt,0.0002492524905247012
+Adult,Naive Bayes,sex,0,education,0.0329150161309767
+Adult,Naive Bayes,sex,0,education-num,0.027993056801125273
+Adult,Naive Bayes,sex,0,marital-status,0.03575364631879924
+Adult,Naive Bayes,sex,0,occupation,0.02013286409294266
+Adult,Naive Bayes,sex,0,relationship,0.036385818962575554
+Adult,Naive Bayes,sex,0,capital-gain,0.02540843552507348
+Adult,Naive Bayes,sex,0,capital-loss,0.015234108469308288
+Adult,Naive Bayes,sex,0,hours-per-week,0.012169092903190473
+Adult,Naive Bayes,sex,0,native-country,0.0019245976076911308
+Adult,Naive Bayes,sex,1,age,0.014493485812293044
+Adult,Naive Bayes,sex,1,workclass,0.0038974144427580126
+Adult,Naive Bayes,sex,1,fnlwgt,0.0007675201221806927
+Adult,Naive Bayes,sex,1,education,0.030842331871848407
+Adult,Naive Bayes,sex,1,education-num,0.0273751691837114
+Adult,Naive Bayes,sex,1,marital-status,0.03624750267771741
+Adult,Naive Bayes,sex,1,occupation,0.023563270030608843
+Adult,Naive Bayes,sex,1,relationship,0.036721753673917015
+Adult,Naive Bayes,sex,1,capital-gain,0.025026134869001626
+Adult,Naive Bayes,sex,1,capital-loss,0.01629724987380541
+Adult,Naive Bayes,sex,1,hours-per-week,0.01143021722831706
+Adult,Naive Bayes,sex,1,native-country,0.0018352061442161976
+Adult,Naive Bayes,sex,2,age,0.01472283314969754
+Adult,Naive Bayes,sex,2,workclass,0.004630242440903718
+Adult,Naive Bayes,sex,2,fnlwgt,0.00018408789162273342
+Adult,Naive Bayes,sex,2,education,0.03302945044884157
+Adult,Naive Bayes,sex,2,education-num,0.030136970086059763
+Adult,Naive Bayes,sex,2,marital-status,0.03827993209774279
+Adult,Naive Bayes,sex,2,occupation,0.02106746087930466
+Adult,Naive Bayes,sex,2,relationship,0.03787905549005317
+Adult,Naive Bayes,sex,2,capital-gain,0.026822834430680703
+Adult,Naive Bayes,sex,2,capital-loss,0.015119617300666428
+Adult,Naive Bayes,sex,2,hours-per-week,0.012659938552483166
+Adult,Naive Bayes,sex,2,native-country,0.0015448141810895182
+Adult,Naive Bayes,sex,3,age,0.015396635236445211
+Adult,Naive Bayes,sex,3,workclass,0.004957287207273365
+Adult,Naive Bayes,sex,3,fnlwgt,0.00033348852015338825
+Adult,Naive Bayes,sex,3,education,0.033342186350569604
+Adult,Naive Bayes,sex,3,education-num,0.030042604584887177
+Adult,Naive Bayes,sex,3,marital-status,0.03691832052433183
+Adult,Naive Bayes,sex,3,occupation,0.02077035793645588
+Adult,Naive Bayes,sex,3,relationship,0.03712453860992956
+Adult,Naive Bayes,sex,3,capital-gain,0.024998160002815056
+Adult,Naive Bayes,sex,3,capital-loss,0.014838005209702987
+Adult,Naive Bayes,sex,3,hours-per-week,0.012078721926164207
+Adult,Naive Bayes,sex,3,native-country,0.001863821079609318
+Adult,Naive Bayes,sex,4,age,0.015820345243348667
+Adult,Naive Bayes,sex,4,workclass,0.004880646053777174
+Adult,Naive Bayes,sex,4,fnlwgt,0.000793555615561431
+Adult,Naive Bayes,sex,4,education,0.03340602256168015
+Adult,Naive Bayes,sex,4,education-num,0.0296383277495417
+Adult,Naive Bayes,sex,4,marital-status,0.03656277782571003
+Adult,Naive Bayes,sex,4,occupation,0.02138700114086963
+Adult,Naive Bayes,sex,4,relationship,0.035832206411724736
+Adult,Naive Bayes,sex,4,capital-gain,0.022876913721167343
+Adult,Naive Bayes,sex,4,capital-loss,0.01625205841108783
+Adult,Naive Bayes,sex,4,hours-per-week,0.011818133417605702
+Adult,Naive Bayes,sex,4,native-country,0.0014353526857448589
+Adult,Naive Bayes,sex,5,age,0.013759036706667014
+Adult,Naive Bayes,sex,5,workclass,0.004050890454593026
+Adult,Naive Bayes,sex,5,fnlwgt,0.00020564711413105784
+Adult,Naive Bayes,sex,5,education,0.031063031834160766
+Adult,Naive Bayes,sex,5,education-num,0.027580678507345774
+Adult,Naive Bayes,sex,5,marital-status,0.03401666697956673
+Adult,Naive Bayes,sex,5,occupation,0.019135270423256266
+Adult,Naive Bayes,sex,5,relationship,0.03326557175405695
+Adult,Naive Bayes,sex,5,capital-gain,0.02522336377893537
+Adult,Naive Bayes,sex,5,capital-loss,0.016478186230827013
+Adult,Naive Bayes,sex,5,hours-per-week,0.010992031989854588
+Adult,Naive Bayes,sex,5,native-country,0.0016105916159585149
+Adult,Naive Bayes,sex,6,age,0.014296679794843569
+Adult,Naive Bayes,sex,6,workclass,0.004774788757696516
+Adult,Naive Bayes,sex,6,fnlwgt,0.00027532918494942437
+Adult,Naive Bayes,sex,6,education,0.031872797209008354
+Adult,Naive Bayes,sex,6,education-num,0.027634207870645966
+Adult,Naive Bayes,sex,6,marital-status,0.034731142837390074
+Adult,Naive Bayes,sex,6,occupation,0.019225990812810345
+Adult,Naive Bayes,sex,6,relationship,0.035251523238720626
+Adult,Naive Bayes,sex,6,capital-gain,0.026783200499692673
+Adult,Naive Bayes,sex,6,capital-loss,0.015799607787549342
+Adult,Naive Bayes,sex,6,hours-per-week,0.010528986489601561
+Adult,Naive Bayes,sex,6,native-country,0.0018508964033997182
+Adult,Naive Bayes,sex,7,age,0.013734026583259748
+Adult,Naive Bayes,sex,7,workclass,0.0032662897208781626
+Adult,Naive Bayes,sex,7,fnlwgt,0.00022373664576024466
+Adult,Naive Bayes,sex,7,education,0.03187870483547063
+Adult,Naive Bayes,sex,7,education-num,0.028467179825065175
+Adult,Naive Bayes,sex,7,marital-status,0.03348270807801173
+Adult,Naive Bayes,sex,7,occupation,0.016318605393024068
+Adult,Naive Bayes,sex,7,relationship,0.03424082307790735
+Adult,Naive Bayes,sex,7,capital-gain,0.02730266215459508
+Adult,Naive Bayes,sex,7,capital-loss,0.01609785114246574
+Adult,Naive Bayes,sex,7,hours-per-week,0.010513134132598304
+Adult,Naive Bayes,sex,7,native-country,0.0022052033494343454
+Adult,Naive Bayes,sex,8,age,0.01395511724452384
+Adult,Naive Bayes,sex,8,workclass,0.004632882578200883
+Adult,Naive Bayes,sex,8,fnlwgt,0.0005918329154011803
+Adult,Naive Bayes,sex,8,education,0.03320373083042403
+Adult,Naive Bayes,sex,8,education-num,0.030351838272363985
+Adult,Naive Bayes,sex,8,marital-status,0.03549553280007552
+Adult,Naive Bayes,sex,8,occupation,0.020620391642750934
+Adult,Naive Bayes,sex,8,relationship,0.035631099568868965
+Adult,Naive Bayes,sex,8,capital-gain,0.023403341947437865
+Adult,Naive Bayes,sex,8,capital-loss,0.01504841645431377
+Adult,Naive Bayes,sex,8,hours-per-week,0.011477998423489167
+Adult,Naive Bayes,sex,8,native-country,0.001715242591260413
+Adult,Naive Bayes,sex,9,age,0.0150110165585711
+Adult,Naive Bayes,sex,9,workclass,0.004291693710891881
+Adult,Naive Bayes,sex,9,fnlwgt,0.0004961878580408474
+Adult,Naive Bayes,sex,9,education,0.03116736333084229
+Adult,Naive Bayes,sex,9,education-num,0.028298784299484535
+Adult,Naive Bayes,sex,9,marital-status,0.03666403970609959
+Adult,Naive Bayes,sex,9,occupation,0.019883966348414637
+Adult,Naive Bayes,sex,9,relationship,0.036326821356049935
+Adult,Naive Bayes,sex,9,capital-gain,0.02665775540027392
+Adult,Naive Bayes,sex,9,capital-loss,0.014578902592427065
+Adult,Naive Bayes,sex,9,hours-per-week,0.011362380806791134
+Adult,Naive Bayes,sex,9,native-country,0.0016413873944456092
+Adult,Logistic regression,race,0,age,0.004828599827261479
+Adult,Logistic regression,race,0,workclass,0.004031292715675465
+Adult,Logistic regression,race,0,fnlwgt,0.0016430586167884092
+Adult,Logistic regression,race,0,education,0.001259154004479414
+Adult,Logistic regression,race,0,education-num,0.007248469371263745
+Adult,Logistic regression,race,0,marital-status,0.027980541975063833
+Adult,Logistic regression,race,0,occupation,0.011135046561375914
+Adult,Logistic regression,race,0,relationship,0.004355365088145631
+Adult,Logistic regression,race,0,capital-gain,0.003962672736787081
+Adult,Logistic regression,race,0,capital-loss,0.0009075537330323735
+Adult,Logistic regression,race,0,hours-per-week,0.005300178945538333
+Adult,Logistic regression,race,0,native-country,0.006226446525828891
+Adult,Logistic regression,race,1,age,0.007823497260731116
+Adult,Logistic regression,race,1,workclass,0.0027223995478093898
+Adult,Logistic regression,race,1,fnlwgt,0.000801290602038926
+Adult,Logistic regression,race,1,education,0.0015114847649130084
+Adult,Logistic regression,race,1,education-num,0.007939920855577393
+Adult,Logistic regression,race,1,marital-status,0.0318381072940355
+Adult,Logistic regression,race,1,occupation,0.01540112486150832
+Adult,Logistic regression,race,1,relationship,0.004355113193563055
+Adult,Logistic regression,race,1,capital-gain,0.005055432628562656
+Adult,Logistic regression,race,1,capital-loss,0.0014448504054792768
+Adult,Logistic regression,race,1,hours-per-week,0.007611308859221369
+Adult,Logistic regression,race,1,native-country,0.003443453145315184
+Adult,Logistic regression,race,2,age,0.007220617030136306
+Adult,Logistic regression,race,2,workclass,0.0033659772052453936
+Adult,Logistic regression,race,2,fnlwgt,0.0023494270114306865
+Adult,Logistic regression,race,2,education,0.0009404718398455372
+Adult,Logistic regression,race,2,education-num,0.003767006961678157
+Adult,Logistic regression,race,2,marital-status,0.029530639061627385
+Adult,Logistic regression,race,2,occupation,0.01041362545641726
+Adult,Logistic regression,race,2,relationship,0.006810547317469995
+Adult,Logistic regression,race,2,capital-gain,0.0028295152816363465
+Adult,Logistic regression,race,2,capital-loss,0.001015290844875849
+Adult,Logistic regression,race,2,hours-per-week,0.004353411776610578
+Adult,Logistic regression,race,2,native-country,0.0039036300874778244
+Adult,Logistic regression,race,3,age,0.0036766951235677843
+Adult,Logistic regression,race,3,workclass,0.004889508951302454
+Adult,Logistic regression,race,3,fnlwgt,0.0023303717501155204
+Adult,Logistic regression,race,3,education,0.0027522542066626327
+Adult,Logistic regression,race,3,education-num,0.0057659132037429115
+Adult,Logistic regression,race,3,marital-status,0.026892018414249024
+Adult,Logistic regression,race,3,occupation,0.009203942587514571
+Adult,Logistic regression,race,3,relationship,0.002781978388609896
+Adult,Logistic regression,race,3,capital-gain,0.005083054555548921
+Adult,Logistic regression,race,3,capital-loss,0.0013766647376293282
+Adult,Logistic regression,race,3,hours-per-week,0.0027642158840350387
+Adult,Logistic regression,race,3,native-country,0.005750509706802111
+Adult,Logistic regression,race,4,age,0.004761116439428425
+Adult,Logistic regression,race,4,workclass,0.0036155151433946387
+Adult,Logistic regression,race,4,fnlwgt,0.002333175721568667
+Adult,Logistic regression,race,4,education,0.0022482965264184933
+Adult,Logistic regression,race,4,education-num,0.006933371056804871
+Adult,Logistic regression,race,4,marital-status,0.02960085143573198
+Adult,Logistic regression,race,4,occupation,0.01130434854826692
+Adult,Logistic regression,race,4,relationship,0.006836993492839576
+Adult,Logistic regression,race,4,capital-gain,0.008490269157615412
+Adult,Logistic regression,race,4,capital-loss,0.0013646440454104611
+Adult,Logistic regression,race,4,hours-per-week,0.004653803175111148
+Adult,Logistic regression,race,4,native-country,0.005355032726818717
+Adult,Logistic regression,race,5,age,0.0029111476752676823
+Adult,Logistic regression,race,5,workclass,0.002987919083258164
+Adult,Logistic regression,race,5,fnlwgt,0.0026136032444176783
+Adult,Logistic regression,race,5,education,0.002227957574952455
+Adult,Logistic regression,race,5,education-num,0.003447596868046815
+Adult,Logistic regression,race,5,marital-status,0.02457589672183551
+Adult,Logistic regression,race,5,occupation,0.009562892825250458
+Adult,Logistic regression,race,5,relationship,0.0013078262642412992
+Adult,Logistic regression,race,5,capital-gain,0.005364404812476758
+Adult,Logistic regression,race,5,capital-loss,0.0014128562209163669
+Adult,Logistic regression,race,5,hours-per-week,0.002479920645968642
+Adult,Logistic regression,race,5,native-country,0.0024163485909077242
+Adult,Logistic regression,race,6,age,0.006833869314328089
+Adult,Logistic regression,race,6,workclass,0.003115475355034196
+Adult,Logistic regression,race,6,fnlwgt,0.0025318405885276438
+Adult,Logistic regression,race,6,education,0.001260877997269204
+Adult,Logistic regression,race,6,education-num,0.009677037535560097
+Adult,Logistic regression,race,6,marital-status,0.029569594511696447
+Adult,Logistic regression,race,6,occupation,0.013635546874535226
+Adult,Logistic regression,race,6,relationship,0.00905100674118959
+Adult,Logistic regression,race,6,capital-gain,0.0051871486900560955
+Adult,Logistic regression,race,6,capital-loss,0.0009087094736183451
+Adult,Logistic regression,race,6,hours-per-week,0.0034637945298793744
+Adult,Logistic regression,race,6,native-country,0.007683070654937299
+Adult,Logistic regression,race,7,age,0.006998952452231096
+Adult,Logistic regression,race,7,workclass,0.0025084525622694085
+Adult,Logistic regression,race,7,fnlwgt,0.0008201006583298392
+Adult,Logistic regression,race,7,education,0.0009196676192223599
+Adult,Logistic regression,race,7,education-num,0.0035681995338592578
+Adult,Logistic regression,race,7,marital-status,0.0262725680743107
+Adult,Logistic regression,race,7,occupation,0.007635170618961485
+Adult,Logistic regression,race,7,relationship,0.007746176152493201
+Adult,Logistic regression,race,7,capital-gain,0.00612147449351535
+Adult,Logistic regression,race,7,capital-loss,0.0007981165773394263
+Adult,Logistic regression,race,7,hours-per-week,0.0034840393186806803
+Adult,Logistic regression,race,7,native-country,0.005845957920308414
+Adult,Logistic regression,race,8,age,0.005371542075668483
+Adult,Logistic regression,race,8,workclass,0.0021527995448015575
+Adult,Logistic regression,race,8,fnlwgt,0.0012098961826682076
+Adult,Logistic regression,race,8,education,0.0010139819414797593
+Adult,Logistic regression,race,8,education-num,0.0038994884531165313
+Adult,Logistic regression,race,8,marital-status,0.02828294847397428
+Adult,Logistic regression,race,8,occupation,0.008783892806723453
+Adult,Logistic regression,race,8,relationship,0.0032742177724222913
+Adult,Logistic regression,race,8,capital-gain,0.0033301065299968734
+Adult,Logistic regression,race,8,capital-loss,0.000990789206349725
+Adult,Logistic regression,race,8,hours-per-week,0.002655535091107236
+Adult,Logistic regression,race,8,native-country,0.00559996005435256
+Adult,Logistic regression,race,9,age,0.004960431932167405
+Adult,Logistic regression,race,9,workclass,0.0028964326632667584
+Adult,Logistic regression,race,9,fnlwgt,0.002357385909725612
+Adult,Logistic regression,race,9,education,0.0023871329269208306
+Adult,Logistic regression,race,9,education-num,0.004705151366947244
+Adult,Logistic regression,race,9,marital-status,0.032267674157888684
+Adult,Logistic regression,race,9,occupation,0.011889531192872104
+Adult,Logistic regression,race,9,relationship,0.003197497773980057
+Adult,Logistic regression,race,9,capital-gain,0.005122529675276694
+Adult,Logistic regression,race,9,capital-loss,0.0009904827024195082
+Adult,Logistic regression,race,9,hours-per-week,0.0029236809778123304
+Adult,Logistic regression,race,9,native-country,0.004630037516323973
+Adult,Naive Bayes,race,0,age,0.0066906954884380756
+Adult,Naive Bayes,race,0,workclass,0.0025494691335911255
+Adult,Naive Bayes,race,0,fnlwgt,0.0006712403440467446
+Adult,Naive Bayes,race,0,education,0.011759872741961
+Adult,Naive Bayes,race,0,education-num,0.010458357417504054
+Adult,Naive Bayes,race,0,marital-status,0.012778300445866808
+Adult,Naive Bayes,race,0,occupation,0.009899918101124916
+Adult,Naive Bayes,race,0,relationship,0.012280462668679108
+Adult,Naive Bayes,race,0,capital-gain,0.013428125739437951
+Adult,Naive Bayes,race,0,capital-loss,0.009025612502849752
+Adult,Naive Bayes,race,0,hours-per-week,0.00479358043440888
+Adult,Naive Bayes,race,0,native-country,0.002627124744569749
+Adult,Naive Bayes,race,1,age,0.00492697403624247
+Adult,Naive Bayes,race,1,workclass,0.001269981975164093
+Adult,Naive Bayes,race,1,fnlwgt,0.0005649865660827564
+Adult,Naive Bayes,race,1,education,0.011672950395812018
+Adult,Naive Bayes,race,1,education-num,0.009584759394787059
+Adult,Naive Bayes,race,1,marital-status,0.013129873831680705
+Adult,Naive Bayes,race,1,occupation,0.010310215129383146
+Adult,Naive Bayes,race,1,relationship,0.01365152154481682
+Adult,Naive Bayes,race,1,capital-gain,0.012820720166393315
+Adult,Naive Bayes,race,1,capital-loss,0.008122521031856516
+Adult,Naive Bayes,race,1,hours-per-week,0.004041831228176894
+Adult,Naive Bayes,race,1,native-country,0.000534979287274226
+Adult,Naive Bayes,race,2,age,0.005827316332661485
+Adult,Naive Bayes,race,2,workclass,0.0005498533000102501
+Adult,Naive Bayes,race,2,fnlwgt,0.00012867465136724433
+Adult,Naive Bayes,race,2,education,0.012087670470978128
+Adult,Naive Bayes,race,2,education-num,0.009537676770486062
+Adult,Naive Bayes,race,2,marital-status,0.012671488197717472
+Adult,Naive Bayes,race,2,occupation,0.009174489655232532
+Adult,Naive Bayes,race,2,relationship,0.013385018174346364
+Adult,Naive Bayes,race,2,capital-gain,0.014103097143165206
+Adult,Naive Bayes,race,2,capital-loss,0.011234716819675142
+Adult,Naive Bayes,race,2,hours-per-week,0.004454367625909231
+Adult,Naive Bayes,race,2,native-country,0.0028347053466816347
+Adult,Naive Bayes,race,3,age,0.004655480307326583
+Adult,Naive Bayes,race,3,workclass,0.0012168042537296516
+Adult,Naive Bayes,race,3,fnlwgt,0.0009570706556388517
+Adult,Naive Bayes,race,3,education,0.01111734122284236
+Adult,Naive Bayes,race,3,education-num,0.00825144525219884
+Adult,Naive Bayes,race,3,marital-status,0.011691365270867912
+Adult,Naive Bayes,race,3,occupation,0.00752135639098714
+Adult,Naive Bayes,race,3,relationship,0.012903875993551963
+Adult,Naive Bayes,race,3,capital-gain,0.01840035075151881
+Adult,Naive Bayes,race,3,capital-loss,0.012553818461881772
+Adult,Naive Bayes,race,3,hours-per-week,0.004295610263959931
+Adult,Naive Bayes,race,3,native-country,0.0016994695593037664
+Adult,Naive Bayes,race,4,age,0.006624870250590255
+Adult,Naive Bayes,race,4,workclass,0.002617863124978985
+Adult,Naive Bayes,race,4,fnlwgt,0.0006951959186673462
+Adult,Naive Bayes,race,4,education,0.013707056388515586
+Adult,Naive Bayes,race,4,education-num,0.011343203124145707
+Adult,Naive Bayes,race,4,marital-status,0.013802436652043748
+Adult,Naive Bayes,race,4,occupation,0.010187444035942685
+Adult,Naive Bayes,race,4,relationship,0.015140020012449306
+Adult,Naive Bayes,race,4,capital-gain,0.017810953916137906
+Adult,Naive Bayes,race,4,capital-loss,0.012118991437888537
+Adult,Naive Bayes,race,4,hours-per-week,0.0053389077421658
+Adult,Naive Bayes,race,4,native-country,0.0022572666936396812
+Adult,Naive Bayes,race,5,age,0.00554209308979339
+Adult,Naive Bayes,race,5,workclass,0.001078943220436629
+Adult,Naive Bayes,race,5,fnlwgt,0.0006969577769631932
+Adult,Naive Bayes,race,5,education,0.010271542030532701
+Adult,Naive Bayes,race,5,education-num,0.009448551900794628
+Adult,Naive Bayes,race,5,marital-status,0.010042275955900787
+Adult,Naive Bayes,race,5,occupation,0.008469798897338596
+Adult,Naive Bayes,race,5,relationship,0.012015730979280255
+Adult,Naive Bayes,race,5,capital-gain,0.014000094084539652
+Adult,Naive Bayes,race,5,capital-loss,0.01157640360851545
+Adult,Naive Bayes,race,5,hours-per-week,0.004753033683661807
+Adult,Naive Bayes,race,5,native-country,0.0034683572771619015
+Adult,Naive Bayes,race,6,age,0.005209264948648648
+Adult,Naive Bayes,race,6,workclass,0.0029230527071735348
+Adult,Naive Bayes,race,6,fnlwgt,0.0004474665020918478
+Adult,Naive Bayes,race,6,education,0.01443986200854403
+Adult,Naive Bayes,race,6,education-num,0.013088438928786427
+Adult,Naive Bayes,race,6,marital-status,0.014172678707942987
+Adult,Naive Bayes,race,6,occupation,0.011276769508902192
+Adult,Naive Bayes,race,6,relationship,0.013585831484887711
+Adult,Naive Bayes,race,6,capital-gain,0.01605167113879346
+Adult,Naive Bayes,race,6,capital-loss,0.009218521302751224
+Adult,Naive Bayes,race,6,hours-per-week,0.004120771989002629
+Adult,Naive Bayes,race,6,native-country,0.0007101481642350554
+Adult,Naive Bayes,race,7,age,0.005498438732253657
+Adult,Naive Bayes,race,7,workclass,0.0014238273712278385
+Adult,Naive Bayes,race,7,fnlwgt,0.0006806307807364798
+Adult,Naive Bayes,race,7,education,0.006616428333601682
+Adult,Naive Bayes,race,7,education-num,0.005944283050347067
+Adult,Naive Bayes,race,7,marital-status,0.008942803947288695
+Adult,Naive Bayes,race,7,occupation,0.006915046704904809
+Adult,Naive Bayes,race,7,relationship,0.010062699630723478
+Adult,Naive Bayes,race,7,capital-gain,0.01594170994353588
+Adult,Naive Bayes,race,7,capital-loss,0.010170429670701964
+Adult,Naive Bayes,race,7,hours-per-week,0.0029028839736146782
+Adult,Naive Bayes,race,7,native-country,0.002330689779836072
+Adult,Naive Bayes,race,8,age,0.005067866938263979
+Adult,Naive Bayes,race,8,workclass,0.0013947157890616055
+Adult,Naive Bayes,race,8,fnlwgt,0.0011305024853691045
+Adult,Naive Bayes,race,8,education,0.012694840477925263
+Adult,Naive Bayes,race,8,education-num,0.0107957509299286
+Adult,Naive Bayes,race,8,marital-status,0.013090297563370629
+Adult,Naive Bayes,race,8,occupation,0.008499647408674286
+Adult,Naive Bayes,race,8,relationship,0.012931989158161322
+Adult,Naive Bayes,race,8,capital-gain,0.014664850090794324
+Adult,Naive Bayes,race,8,capital-loss,0.008856360799894346
+Adult,Naive Bayes,race,8,hours-per-week,0.003930480789561966
+Adult,Naive Bayes,race,8,native-country,0.0021221063182766758
+Adult,Naive Bayes,race,9,age,0.0067972639653289466
+Adult,Naive Bayes,race,9,workclass,0.002507180071267062
+Adult,Naive Bayes,race,9,fnlwgt,0.0012683575678587786
+Adult,Naive Bayes,race,9,education,0.01202466689527285
+Adult,Naive Bayes,race,9,education-num,0.012329099164362551
+Adult,Naive Bayes,race,9,marital-status,0.01435140017153034
+Adult,Naive Bayes,race,9,occupation,0.010501679071751587
+Adult,Naive Bayes,race,9,relationship,0.01444700806335682
+Adult,Naive Bayes,race,9,capital-gain,0.012294838517126311
+Adult,Naive Bayes,race,9,capital-loss,0.01033350213855504
+Adult,Naive Bayes,race,9,hours-per-week,0.005453943253506305
+Adult,Naive Bayes,race,9,native-country,0.0006619518191498003
+German Credit,Logistic regression,sex,0,checking_account,0.012488252214279617
+German Credit,Logistic regression,sex,0,duration_months,0.0243651449130901
+German Credit,Logistic regression,sex,0,credit_history,0.015468155194182598
+German Credit,Logistic regression,sex,0,purpose,0.013387254483144906
+German Credit,Logistic regression,sex,0,credit_amount,0.029050019460978384
+German Credit,Logistic regression,sex,0,savings,0.013375862690931172
+German Credit,Logistic regression,sex,0,employment_since,0.010538357113699538
+German Credit,Logistic regression,sex,0,installment_rate,0.008174560229354755
+German Credit,Logistic regression,sex,0,other_parties,0.00859320859320858
+German Credit,Logistic regression,sex,0,residence_since,0.01321447896790361
+German Credit,Logistic regression,sex,0,property,0.02596853966716981
+German Credit,Logistic regression,sex,0,other_payment_plans,0.00681608900786983
+German Credit,Logistic regression,sex,0,housing,0.021136521136521057
+German Credit,Logistic regression,sex,0,existing_credits,0.027029874975080425
+German Credit,Logistic regression,sex,0,job,0.01057632975441194
+German Credit,Logistic regression,sex,0,num_dependents,0.006112645838673225
+German Credit,Logistic regression,sex,0,own_telephone,0.01561814712499644
+German Credit,Logistic regression,sex,0,foreign_worker,0.004307046772800161
+German Credit,Logistic regression,sex,1,checking_account,0.05042016806722692
+German Credit,Logistic regression,sex,1,duration_months,0.010609243697478987
+German Credit,Logistic regression,sex,1,credit_history,0.03694852941176476
+German Credit,Logistic regression,sex,1,purpose,0.04262079831932777
+German Credit,Logistic regression,sex,1,credit_amount,0.014338235294117641
+German Credit,Logistic regression,sex,1,savings,0.01292016806722689
+German Credit,Logistic regression,sex,1,employment_since,0.04359243697478997
+German Credit,Logistic regression,sex,1,installment_rate,0.02040441176470592
+German Credit,Logistic regression,sex,1,other_parties,0.009269957983193267
+German Credit,Logistic regression,sex,1,residence_since,0.012316176470588224
+German Credit,Logistic regression,sex,1,property,0.014075630252100868
+German Credit,Logistic regression,sex,1,other_payment_plans,0.02762605042016809
+German Credit,Logistic regression,sex,1,housing,0.05485819327731097
+German Credit,Logistic regression,sex,1,existing_credits,0.007956932773109271
+German Credit,Logistic regression,sex,1,job,0.004149159663865554
+German Credit,Logistic regression,sex,1,num_dependents,0.00021008403361344463
+German Credit,Logistic regression,sex,1,own_telephone,0.012342436974789928
+German Credit,Logistic regression,sex,1,foreign_worker,0.005672268907563016
+German Credit,Logistic regression,sex,2,checking_account,0.07546264820109708
+German Credit,Logistic regression,sex,2,duration_months,0.019224930381574135
+German Credit,Logistic regression,sex,2,credit_history,0.04491622505145707
+German Credit,Logistic regression,sex,2,purpose,0.05374449339207047
+German Credit,Logistic regression,sex,2,credit_amount,0.00970932560933585
+German Credit,Logistic regression,sex,2,savings,0.01845004703318397
+German Credit,Logistic regression,sex,2,employment_since,0.07116819252870886
+German Credit,Logistic regression,sex,2,installment_rate,0.015506049119408349
+German Credit,Logistic regression,sex,2,other_parties,0.02424490784289981
+German Credit,Logistic regression,sex,2,residence_since,0.0067131720855724275
+German Credit,Logistic regression,sex,2,property,0.010325879427405904
+German Credit,Logistic regression,sex,2,other_payment_plans,0.00803475798865615
+German Credit,Logistic regression,sex,2,housing,0.05164709279041826
+German Credit,Logistic regression,sex,2,existing_credits,0.01446573097018745
+German Credit,Logistic regression,sex,2,job,0.0030129178269737824
+German Credit,Logistic regression,sex,2,num_dependents,0.003030613480362476
+German Credit,Logistic regression,sex,2,own_telephone,0.00963854299578094
+German Credit,Logistic regression,sex,2,foreign_worker,0.009215710014808443
+German Credit,Logistic regression,sex,3,checking_account,0.013219744327818594
+German Credit,Logistic regression,sex,3,duration_months,0.02252783996743527
+German Credit,Logistic regression,sex,3,credit_history,0.019470047199527017
+German Credit,Logistic regression,sex,3,purpose,0.013816765039397539
+German Credit,Logistic regression,sex,3,credit_amount,0.0324416790238324
+German Credit,Logistic regression,sex,3,savings,0.011896800705569954
+German Credit,Logistic regression,sex,3,employment_since,0.018838135667141542
+German Credit,Logistic regression,sex,3,installment_rate,0.006784326267942098
+German Credit,Logistic regression,sex,3,other_parties,0.010734742534818098
+German Credit,Logistic regression,sex,3,residence_since,0.015380067649424845
+German Credit,Logistic regression,sex,3,property,0.010835538239370456
+German Credit,Logistic regression,sex,3,other_payment_plans,0.014850890200525347
+German Credit,Logistic regression,sex,3,housing,0.02776146308841908
+German Credit,Logistic regression,sex,3,existing_credits,0.004275094738270435
+German Credit,Logistic regression,sex,3,job,0.008076255827251733
+German Credit,Logistic regression,sex,3,num_dependents,0.0034570988282499825
+German Credit,Logistic regression,sex,3,own_telephone,0.01257523333236411
+German Credit,Logistic regression,sex,3,foreign_worker,0.005826767074695438
+German Credit,Logistic regression,sex,4,checking_account,0.014987247325745167
+German Credit,Logistic regression,sex,4,duration_months,0.02479919296509193
+German Credit,Logistic regression,sex,4,credit_history,0.011532604971639604
+German Credit,Logistic regression,sex,4,purpose,0.008312078876241979
+German Credit,Logistic regression,sex,4,credit_amount,0.01444668620807793
+German Credit,Logistic regression,sex,4,savings,0.007067265598233674
+German Credit,Logistic regression,sex,4,employment_since,0.009250447295291031
+German Credit,Logistic regression,sex,4,installment_rate,0.017823289809280884
+German Credit,Logistic regression,sex,4,other_parties,0.005437968708363461
+German Credit,Logistic regression,sex,4,residence_since,0.011576382808633734
+German Credit,Logistic regression,sex,4,property,0.02107617343636984
+German Credit,Logistic regression,sex,4,other_payment_plans,0.015484030606418208
+German Credit,Logistic regression,sex,4,housing,0.011688682477444912
+German Credit,Logistic regression,sex,4,existing_credits,0.010539038410293489
+German Credit,Logistic regression,sex,4,job,0.007950435874985683
+German Credit,Logistic regression,sex,4,num_dependents,0.004248353572652175
+German Credit,Logistic regression,sex,4,own_telephone,0.013869960790285107
+German Credit,Logistic regression,sex,4,foreign_worker,0.009914728387072236
+German Credit,Logistic regression,sex,5,checking_account,0.017012063099288564
+German Credit,Logistic regression,sex,5,duration_months,0.007976337766780094
+German Credit,Logistic regression,sex,5,credit_history,0.020364212805443826
+German Credit,Logistic regression,sex,5,purpose,0.01622332199195794
+German Credit,Logistic regression,sex,5,credit_amount,0.008958397772966298
+German Credit,Logistic regression,sex,5,savings,0.01476183111660997
+German Credit,Logistic regression,sex,5,employment_since,0.02892050726879062
+German Credit,Logistic regression,sex,5,installment_rate,0.016165326322301277
+German Credit,Logistic regression,sex,5,other_parties,0.0030157748221465996
+German Credit,Logistic regression,sex,5,residence_since,0.005003093102381695
+German Credit,Logistic regression,sex,5,property,0.010868388493659153
+German Credit,Logistic regression,sex,5,other_payment_plans,0.008796009897927615
+German Credit,Logistic regression,sex,5,housing,0.024191927002783775
+German Credit,Logistic regression,sex,5,existing_credits,0.00952675533560161
+German Credit,Logistic regression,sex,5,job,0.009414630374265409
+German Credit,Logistic regression,sex,5,num_dependents,0.0
+German Credit,Logistic regression,sex,5,own_telephone,0.01101144447881226
+German Credit,Logistic regression,sex,5,foreign_worker,0.00873414785029385
+German Credit,Logistic regression,sex,6,checking_account,0.06329062671718197
+German Credit,Logistic regression,sex,6,duration_months,0.009917960879582776
+German Credit,Logistic regression,sex,6,credit_history,0.041666425658674865
+German Credit,Logistic regression,sex,6,purpose,0.026143582921209683
+German Credit,Logistic regression,sex,6,credit_amount,0.009828305906623869
+German Credit,Logistic regression,sex,6,savings,0.010767273042774106
+German Credit,Logistic regression,sex,6,employment_since,0.054310668941782124
+German Credit,Logistic regression,sex,6,installment_rate,0.01478921441034987
+German Credit,Logistic regression,sex,6,other_parties,0.0047536416307564664
+German Credit,Logistic regression,sex,6,residence_since,0.009212289479519142
+German Credit,Logistic regression,sex,6,property,0.010210062565674683
+German Credit,Logistic regression,sex,6,other_payment_plans,0.010327674465685277
+German Credit,Logistic regression,sex,6,housing,0.05768670889126689
+German Credit,Logistic regression,sex,6,existing_credits,0.008655079002419708
+German Credit,Logistic regression,sex,6,job,0.0024939506994051787
+German Credit,Logistic regression,sex,6,num_dependents,0.004811483548794482
+German Credit,Logistic regression,sex,6,own_telephone,0.017664921768805887
+German Credit,Logistic regression,sex,6,foreign_worker,0.009154447561481172
+German Credit,Logistic regression,sex,7,checking_account,0.024202811874044772
+German Credit,Logistic regression,sex,7,duration_months,0.021610229829407867
+German Credit,Logistic regression,sex,7,credit_history,0.0188515174816545
+German Credit,Logistic regression,sex,7,purpose,0.020058098140289936
+German Credit,Logistic regression,sex,7,credit_amount,0.019857792460532132
+German Credit,Logistic regression,sex,7,savings,0.026183085087194725
+German Credit,Logistic regression,sex,7,employment_since,0.03002591632728624
+German Credit,Logistic regression,sex,7,installment_rate,0.010257359572428048
+German Credit,Logistic regression,sex,7,other_parties,0.009217858532927059
+German Credit,Logistic regression,sex,7,residence_since,0.008597955173297644
+German Credit,Logistic regression,sex,7,property,0.013220174864010425
+German Credit,Logistic regression,sex,7,other_payment_plans,0.013164165218959734
+German Credit,Logistic regression,sex,7,housing,0.01902239436486015
+German Credit,Logistic regression,sex,7,existing_credits,0.006110747206637612
+German Credit,Logistic regression,sex,7,job,0.006645212124664124
+German Credit,Logistic regression,sex,7,num_dependents,0.006147770531332164
+German Credit,Logistic regression,sex,7,own_telephone,0.010676957252299757
+German Credit,Logistic regression,sex,7,foreign_worker,0.006396491327998188
+German Credit,Logistic regression,sex,8,checking_account,0.04408478726660543
+German Credit,Logistic regression,sex,8,duration_months,0.010334404652586494
+German Credit,Logistic regression,sex,8,credit_history,0.03054790327517599
+German Credit,Logistic regression,sex,8,purpose,0.023331802877257425
+German Credit,Logistic regression,sex,8,credit_amount,0.016888582797673725
+German Credit,Logistic regression,sex,8,savings,0.015377257422711964
+German Credit,Logistic regression,sex,8,employment_since,0.03661233547597185
+German Credit,Logistic regression,sex,8,installment_rate,0.014267676767676752
+German Credit,Logistic regression,sex,8,other_parties,0.016004744413835325
+German Credit,Logistic regression,sex,8,residence_since,0.0053068564432201095
+German Credit,Logistic regression,sex,8,property,0.008298898071625361
+German Credit,Logistic regression,sex,8,other_payment_plans,0.01121824303642487
+German Credit,Logistic regression,sex,8,housing,0.05410544842363022
+German Credit,Logistic regression,sex,8,existing_credits,0.012258953168044085
+German Credit,Logistic regression,sex,8,job,0.008390725436180002
+German Credit,Logistic regression,sex,8,num_dependents,0.008853688399142978
+German Credit,Logistic regression,sex,8,own_telephone,0.011199112335475981
+German Credit,Logistic regression,sex,8,foreign_worker,0.00891108050198961
+German Credit,Logistic regression,sex,9,checking_account,0.017547045229448666
+German Credit,Logistic regression,sex,9,duration_months,0.031532225523641856
+German Credit,Logistic regression,sex,9,credit_history,0.012816844576501207
+German Credit,Logistic regression,sex,9,purpose,0.013027768607167733
+German Credit,Logistic regression,sex,9,credit_amount,0.010283922086497189
+German Credit,Logistic regression,sex,9,savings,0.013933824878030876
+German Credit,Logistic regression,sex,9,employment_since,0.02414071384028462
+German Credit,Logistic regression,sex,9,installment_rate,0.01156780749055425
+German Credit,Logistic regression,sex,9,other_parties,0.007927075309049547
+German Credit,Logistic regression,sex,9,residence_since,0.002360515021459242
+German Credit,Logistic regression,sex,9,property,0.009627306408422276
+German Credit,Logistic regression,sex,9,other_payment_plans,0.008187520633872602
+German Credit,Logistic regression,sex,9,housing,0.013902644803932319
+German Credit,Logistic regression,sex,9,existing_credits,0.004726532408935835
+German Credit,Logistic regression,sex,9,job,0.01648875683210448
+German Credit,Logistic regression,sex,9,num_dependents,0.0034261399068266306
+German Credit,Logistic regression,sex,9,own_telephone,0.013655038333149882
+German Credit,Logistic regression,sex,9,foreign_worker,0.0055592237995671255
+German Credit,Naive Bayes,sex,0,checking_account,0.01852115550745691
+German Credit,Naive Bayes,sex,0,duration_months,0.01308537198948162
+German Credit,Naive Bayes,sex,0,credit_history,0.01557163064012378
+German Credit,Naive Bayes,sex,0,purpose,0.02318799305100675
+German Credit,Naive Bayes,sex,0,credit_amount,0.02031346414908062
+German Credit,Naive Bayes,sex,0,savings,0.012318324647091783
+German Credit,Naive Bayes,sex,0,employment_since,0.05423442409743778
+German Credit,Naive Bayes,sex,0,installment_rate,0.010528863953521483
+German Credit,Naive Bayes,sex,0,other_parties,0.004802589734096596
+German Credit,Naive Bayes,sex,0,residence_since,0.0019869184252746088
+German Credit,Naive Bayes,sex,0,property,0.017910745308005592
+German Credit,Naive Bayes,sex,0,other_payment_plans,0.009667834325368597
+German Credit,Naive Bayes,sex,0,housing,0.03745811143071416
+German Credit,Naive Bayes,sex,0,existing_credits,0.018072129031033148
+German Credit,Naive Bayes,sex,0,job,0.00498485840951598
+German Credit,Naive Bayes,sex,0,num_dependents,0.0036975858893667168
+German Credit,Naive Bayes,sex,0,own_telephone,0.0038798545647860784
+German Credit,Naive Bayes,sex,0,foreign_worker,0.0038637161924833575
+German Credit,Naive Bayes,sex,1,checking_account,0.011817226890756339
+German Credit,Naive Bayes,sex,1,duration_months,0.0314075630252101
+German Credit,Naive Bayes,sex,1,credit_history,0.01292016806722689
+German Credit,Naive Bayes,sex,1,purpose,0.015441176470588269
+German Credit,Naive Bayes,sex,1,credit_amount,0.023897058823529438
+German Credit,Naive Bayes,sex,1,savings,0.004017857142857129
+German Credit,Naive Bayes,sex,1,employment_since,0.02389705882352946
+German Credit,Naive Bayes,sex,1,installment_rate,0.00414915966386552
+German Credit,Naive Bayes,sex,1,other_parties,0.004017857142857129
+German Credit,Naive Bayes,sex,1,residence_since,0.00317752100840335
+German Credit,Naive Bayes,sex,1,property,0.01158088235294119
+German Credit,Naive Bayes,sex,1,other_payment_plans,0.005987394957983205
+German Credit,Naive Bayes,sex,1,housing,0.005934873949579822
+German Credit,Naive Bayes,sex,1,existing_credits,0.0033876050420167726
+German Credit,Naive Bayes,sex,1,job,0.004595588235294113
+German Credit,Naive Bayes,sex,1,num_dependents,0.010793067226890773
+German Credit,Naive Bayes,sex,1,own_telephone,0.003728991596638642
+German Credit,Naive Bayes,sex,1,foreign_worker,0.004753151260504185
+German Credit,Naive Bayes,sex,2,checking_account,0.05351631259837384
+German Credit,Naive Bayes,sex,2,duration_months,0.015734229913105045
+German Credit,Naive Bayes,sex,2,credit_history,0.03559713516685135
+German Credit,Naive Bayes,sex,2,purpose,0.046264820109713015
+German Credit,Naive Bayes,sex,2,credit_amount,0.01686302632926958
+German Credit,Naive Bayes,sex,2,savings,0.015329092585521198
+German Credit,Naive Bayes,sex,2,employment_since,0.03953395237075184
+German Credit,Naive Bayes,sex,2,installment_rate,0.009109536094476133
+German Credit,Naive Bayes,sex,2,other_parties,0.007611925007683651
+German Credit,Naive Bayes,sex,2,residence_since,0.0021495562116400136
+German Credit,Naive Bayes,sex,2,property,0.010431121997559878
+German Credit,Naive Bayes,sex,2,other_payment_plans,0.007840105801380282
+German Credit,Naive Bayes,sex,2,housing,0.04878319099198105
+German Credit,Naive Bayes,sex,2,existing_credits,0.011471440146780799
+German Credit,Naive Bayes,sex,2,job,0.004105391586182472
+German Credit,Naive Bayes,sex,2,num_dependents,0.009268796974974602
+German Credit,Naive Bayes,sex,2,own_telephone,0.004140782892959882
+German Credit,Naive Bayes,sex,2,foreign_worker,0.0019735310279311857
+German Credit,Naive Bayes,sex,3,checking_account,0.009580437879801128
+German Credit,Naive Bayes,sex,3,duration_months,0.015278302755405659
+German Credit,Naive Bayes,sex,3,credit_history,0.012955155603368896
+German Credit,Naive Bayes,sex,3,purpose,0.014743310169705093
+German Credit,Naive Bayes,sex,3,credit_amount,0.019279116874557835
+German Credit,Naive Bayes,sex,3,savings,0.007397823200457498
+German Credit,Naive Bayes,sex,3,employment_since,0.02772172632027836
+German Credit,Naive Bayes,sex,3,installment_rate,0.009033815020498371
+German Credit,Naive Bayes,sex,3,other_parties,0.003512342627860299
+German Credit,Naive Bayes,sex,3,residence_since,0.002983165178960834
+German Credit,Naive Bayes,sex,3,property,0.008829316042993229
+German Credit,Naive Bayes,sex,3,other_payment_plans,0.007185570707217559
+German Credit,Naive Bayes,sex,3,housing,0.01857063937429131
+German Credit,Naive Bayes,sex,3,existing_credits,0.017668323980654967
+German Credit,Naive Bayes,sex,3,job,0.004878899776117229
+German Credit,Naive Bayes,sex,3,num_dependents,0.005028154954011976
+German Credit,Naive Bayes,sex,3,own_telephone,0.004479593715775498
+German Credit,Naive Bayes,sex,3,foreign_worker,0.005080491185221791
+German Credit,Naive Bayes,sex,4,checking_account,0.02091819254634738
+German Credit,Naive Bayes,sex,4,duration_months,0.021095207278541195
+German Credit,Naive Bayes,sex,4,credit_history,0.008934485515246105
+German Credit,Naive Bayes,sex,4,purpose,0.020324336670600286
+German Credit,Naive Bayes,sex,4,credit_amount,0.010910198332635424
+German Credit,Naive Bayes,sex,4,savings,0.012691765959876634
+German Credit,Naive Bayes,sex,4,employment_since,0.022214397198218404
+German Credit,Naive Bayes,sex,4,installment_rate,0.009612090296547282
+German Credit,Naive Bayes,sex,4,other_parties,0.006673265065286082
+German Credit,Naive Bayes,sex,4,residence_since,0.0
+German Credit,Naive Bayes,sex,4,property,0.00695877269785683
+German Credit,Naive Bayes,sex,4,other_payment_plans,0.009054398720925838
+German Credit,Naive Bayes,sex,4,housing,0.010320149225322595
+German Credit,Naive Bayes,sex,4,existing_credits,0.009893791160683674
+German Credit,Naive Bayes,sex,4,job,0.006454375880315166
+German Credit,Naive Bayes,sex,4,num_dependents,0.004663291331988284
+German Credit,Naive Bayes,sex,4,own_telephone,0.006629487228291919
+German Credit,Naive Bayes,sex,4,foreign_worker,0.00454337812630855
+German Credit,Naive Bayes,sex,5,checking_account,0.029662851840395865
+German Credit,Naive Bayes,sex,5,duration_months,0.014185740798020407
+German Credit,Naive Bayes,sex,5,credit_history,0.013435663470460846
+German Credit,Naive Bayes,sex,5,purpose,0.019273894215898535
+German Credit,Naive Bayes,sex,5,credit_amount,0.017824002474481848
+German Credit,Naive Bayes,sex,5,savings,0.012438137952366202
+German Credit,Naive Bayes,sex,5,employment_since,0.01808304979894835
+German Credit,Naive Bayes,sex,5,installment_rate,0.011730590782554928
+German Credit,Naive Bayes,sex,5,other_parties,0.004697649242189928
+German Credit,Naive Bayes,sex,5,residence_since,0.003116300649551518
+German Credit,Naive Bayes,sex,5,property,0.005687442004330312
+German Credit,Naive Bayes,sex,5,other_payment_plans,0.0038741107330652726
+German Credit,Naive Bayes,sex,5,housing,0.01869393751933186
+German Credit,Naive Bayes,sex,5,existing_credits,0.005544386019177205
+German Credit,Naive Bayes,sex,5,job,0.004740179399938138
+German Credit,Naive Bayes,sex,5,num_dependents,0.0024628827714197497
+German Credit,Naive Bayes,sex,5,own_telephone,0.010431487782245574
+German Credit,Naive Bayes,sex,5,foreign_worker,0.0038741107330652726
+German Credit,Naive Bayes,sex,6,checking_account,0.038505364837898015
+German Credit,Naive Bayes,sex,6,duration_months,0.01015125661566938
+German Credit,Naive Bayes,sex,6,credit_history,0.016078125150629986
+German Credit,Naive Bayes,sex,6,purpose,0.03582439193683662
+German Credit,Naive Bayes,sex,6,credit_amount,0.01329207276513289
+German Credit,Naive Bayes,sex,6,savings,0.012205608737985785
+German Credit,Naive Bayes,sex,6,employment_since,0.037851751164068595
+German Credit,Naive Bayes,sex,6,installment_rate,0.015110237055460773
+German Credit,Naive Bayes,sex,6,other_parties,0.006748223771100248
+German Credit,Naive Bayes,sex,6,residence_since,0.011558743287927453
+German Credit,Naive Bayes,sex,6,property,0.017750720613895554
+German Credit,Naive Bayes,sex,6,other_payment_plans,0.005514262852956198
+German Credit,Naive Bayes,sex,6,housing,0.04738409925673136
+German Credit,Naive Bayes,sex,6,existing_credits,0.012235493728972046
+German Credit,Naive Bayes,sex,6,job,0.004225352112676039
+German Credit,Naive Bayes,sex,6,num_dependents,0.00856831612536275
+German Credit,Naive Bayes,sex,6,own_telephone,0.014023773028313636
+German Credit,Naive Bayes,sex,6,foreign_worker,0.007804802807261113
+German Credit,Naive Bayes,sex,7,checking_account,0.020007784391346074
+German Credit,Naive Bayes,sex,7,duration_months,0.019063214953625906
+German Credit,Naive Bayes,sex,7,credit_history,0.024384131233446314
+German Credit,Naive Bayes,sex,7,purpose,0.035183550252043436
+German Credit,Naive Bayes,sex,7,credit_amount,0.01943439751658931
+German Credit,Naive Bayes,sex,7,savings,0.022157035855665985
+German Credit,Naive Bayes,sex,7,employment_since,0.032560590094836715
+German Credit,Naive Bayes,sex,7,installment_rate,0.00975612071502483
+German Credit,Naive Bayes,sex,7,other_parties,0.009507399918358805
+German Credit,Naive Bayes,sex,7,residence_since,0.004027947863564296
+German Credit,Naive Bayes,sex,7,property,0.007688510428236428
+German Credit,Naive Bayes,sex,7,other_payment_plans,0.01636051225092322
+German Credit,Naive Bayes,sex,7,housing,0.024406914817873715
+German Credit,Naive Bayes,sex,7,existing_credits,0.02088020581171266
+German Credit,Naive Bayes,sex,7,job,0.013710021929200022
+German Credit,Naive Bayes,sex,7,num_dependents,0.011174398845631716
+German Credit,Naive Bayes,sex,7,own_telephone,0.005691149526765971
+German Credit,Naive Bayes,sex,7,foreign_worker,0.004944987136767975
+German Credit,Naive Bayes,sex,8,checking_account,0.008746556473829237
+German Credit,Naive Bayes,sex,8,duration_months,0.01240817263544538
+German Credit,Naive Bayes,sex,8,credit_history,0.010625191307009474
+German Credit,Naive Bayes,sex,8,purpose,0.008509335782063055
+German Credit,Naive Bayes,sex,8,credit_amount,0.028699877563513877
+German Credit,Naive Bayes,sex,8,savings,0.010705540250994804
+German Credit,Naive Bayes,sex,8,employment_since,0.0072849709213345885
+German Credit,Naive Bayes,sex,8,installment_rate,0.01404576063666969
+German Credit,Naive Bayes,sex,8,other_parties,0.006133302724211809
+German Credit,Naive Bayes,sex,8,residence_since,0.008562901744719954
+German Credit,Naive Bayes,sex,8,property,0.011531986531986504
+German Credit,Naive Bayes,sex,8,other_payment_plans,0.008448117539026611
+German Credit,Naive Bayes,sex,8,housing,0.00873507805325987
+German Credit,Naive Bayes,sex,8,existing_credits,0.002008723599632678
+German Credit,Naive Bayes,sex,8,job,0.012913223140495833
+German Credit,Naive Bayes,sex,8,num_dependents,0.003497092133455726
+German Credit,Naive Bayes,sex,8,own_telephone,0.005876951331496827
+German Credit,Naive Bayes,sex,8,foreign_worker,0.005199724517906357
+German Credit,Naive Bayes,sex,9,checking_account,0.014179597226807528
+German Credit,Naive Bayes,sex,9,duration_months,0.029925534646564677
+German Credit,Naive Bayes,sex,9,credit_history,0.011355049337881961
+German Credit,Naive Bayes,sex,9,purpose,0.00892850592421407
+German Credit,Naive Bayes,sex,9,credit_amount,0.029868676864385
+German Credit,Naive Bayes,sex,9,savings,0.011553134514507912
+German Credit,Naive Bayes,sex,9,employment_since,0.00830857268625509
+German Credit,Naive Bayes,sex,9,installment_rate,0.015177359597960483
+German Credit,Naive Bayes,sex,9,other_parties,0.013486299108616717
+German Credit,Naive Bayes,sex,9,residence_since,0.002564102564102555
+German Credit,Naive Bayes,sex,9,property,0.0058288397344191225
+German Credit,Naive Bayes,sex,9,other_payment_plans,0.011543963904478916
+German Credit,Naive Bayes,sex,9,housing,0.012215252558600198
+German Credit,Naive Bayes,sex,9,existing_credits,0.003925021092403081
+German Credit,Naive Bayes,sex,9,job,0.01840358020615531
+German Credit,Naive Bayes,sex,9,num_dependents,0.0032959172444151142
+German Credit,Naive Bayes,sex,9,own_telephone,0.005990242470929186
+German Credit,Naive Bayes,sex,9,foreign_worker,0.0025677708081142
+German Credit,Logistic regression,age,0,checking_account,0.061989566752297096
+German Credit,Logistic regression,age,0,duration_months,0.018902775369970547
+German Credit,Logistic regression,age,0,credit_history,0.03057477423523667
+German Credit,Logistic regression,age,0,purpose,0.01256402578367558
+German Credit,Logistic regression,age,0,credit_amount,0.028212321318812916
+German Credit,Logistic regression,age,0,savings,0.023252588611684645
+German Credit,Logistic regression,age,0,employment_since,0.013098296323146996
+German Credit,Logistic regression,age,0,installment_rate,0.012149532710280363
+German Credit,Logistic regression,age,0,other_parties,0.01740555704401825
+German Credit,Logistic regression,age,0,residence_since,0.021727001938503677
+German Credit,Logistic regression,age,0,property,0.02082709492364182
+German Credit,Logistic regression,age,0,other_payment_plans,0.0373831775700935
+German Credit,Logistic regression,age,0,housing,0.046468928779688314
+German Credit,Logistic regression,age,0,existing_credits,0.03856361601866003
+German Credit,Logistic regression,age,0,job,0.015459173220280242
+German Credit,Logistic regression,age,0,num_dependents,0.007645269578099645
+German Credit,Logistic regression,age,0,own_telephone,0.025802587823674984
+German Credit,Logistic regression,age,0,foreign_worker,0.010188964712928105
+German Credit,Logistic regression,age,1,checking_account,0.0397912135711179
+German Credit,Logistic regression,age,1,duration_months,0.027133536320139186
+German Credit,Logistic regression,age,1,credit_history,0.021652892561983474
+German Credit,Logistic regression,age,1,purpose,0.028299260548064354
+German Credit,Logistic regression,age,1,credit_amount,0.04118312309699869
+German Credit,Logistic regression,age,1,savings,0.016581122227055222
+German Credit,Logistic regression,age,1,employment_since,0.02061765985210966
+German Credit,Logistic regression,age,1,installment_rate,0.016389734667246636
+German Credit,Logistic regression,age,1,other_parties,0.012918660287081375
+German Credit,Logistic regression,age,1,residence_since,0.006437581557198801
+German Credit,Logistic regression,age,1,property,0.022070465419747675
+German Credit,Logistic regression,age,1,other_payment_plans,0.022931709438886505
+German Credit,Logistic regression,age,1,housing,0.057607655502392364
+German Credit,Logistic regression,age,1,existing_credits,0.024767290126141782
+German Credit,Logistic regression,age,1,job,0.008481948673336247
+German Credit,Logistic regression,age,1,num_dependents,0.0001652892561983421
+German Credit,Logistic regression,age,1,own_telephone,0.0111265767725098
+German Credit,Logistic regression,age,1,foreign_worker,0.011248368856024349
+German Credit,Logistic regression,age,2,checking_account,0.11054421768707483
+German Credit,Logistic regression,age,2,duration_months,0.02427721088435375
+German Credit,Logistic regression,age,2,credit_history,0.05225340136054422
+German Credit,Logistic regression,age,2,purpose,0.023256802721088432
+German Credit,Logistic regression,age,2,credit_amount,0.011819727891156474
+German Credit,Logistic regression,age,2,savings,0.032993197278911576
+German Credit,Logistic regression,age,2,employment_since,0.06921768707482995
+German Credit,Logistic regression,age,2,installment_rate,0.017984693877551028
+German Credit,Logistic regression,age,2,other_parties,0.010246598639455807
+German Credit,Logistic regression,age,2,residence_since,0.012797619047619068
+German Credit,Logistic regression,age,2,property,0.01016156462585036
+German Credit,Logistic regression,age,2,other_payment_plans,0.01513605442176873
+German Credit,Logistic regression,age,2,housing,0.08962585034013605
+German Credit,Logistic regression,age,2,existing_credits,0.009523809523809513
+German Credit,Logistic regression,age,2,job,0.0075255102040816535
+German Credit,Logistic regression,age,2,num_dependents,0.006717687074829925
+German Credit,Logistic regression,age,2,own_telephone,0.025425170068027213
+German Credit,Logistic regression,age,2,foreign_worker,0.012329931972789143
+German Credit,Logistic regression,age,3,checking_account,0.05916123848113386
+German Credit,Logistic regression,age,3,duration_months,0.023473696808055944
+German Credit,Logistic regression,age,3,credit_history,0.051828486433810314
+German Credit,Logistic regression,age,3,purpose,0.03709972474397771
+German Credit,Logistic regression,age,3,credit_amount,0.02157767861722317
+German Credit,Logistic regression,age,3,savings,0.022514574891863724
+German Credit,Logistic regression,age,3,employment_since,0.036831307380622645
+German Credit,Logistic regression,age,3,installment_rate,0.016221299003265455
+German Credit,Logistic regression,age,3,other_parties,0.01581781812586548
+German Credit,Logistic regression,age,3,residence_since,0.023034312971226312
+German Credit,Logistic regression,age,3,property,0.019825272264109017
+German Credit,Logistic regression,age,3,other_payment_plans,0.02157767861722317
+German Credit,Logistic regression,age,3,housing,0.057906344565830645
+German Credit,Logistic regression,age,3,existing_credits,0.012205296541348287
+German Credit,Logistic regression,age,3,job,0.009076610076763946
+German Credit,Logistic regression,age,3,num_dependents,0.01173000974508901
+German Credit,Logistic regression,age,3,own_telephone,0.01784377083653894
+German Credit,Logistic regression,age,3,foreign_worker,0.008449163119112313
+German Credit,Logistic regression,age,4,checking_account,0.046202416568868934
+German Credit,Logistic regression,age,4,duration_months,0.02849468586257623
+German Credit,Logistic regression,age,4,credit_history,0.01861022496239608
+German Credit,Logistic regression,age,4,purpose,0.02444172630952578
+German Credit,Logistic regression,age,4,credit_amount,0.02552438883287326
+German Credit,Logistic regression,age,4,savings,0.013763863865518455
+German Credit,Logistic regression,age,4,employment_since,0.013418403609977047
+German Credit,Logistic regression,age,4,installment_rate,0.05024215276285553
+German Credit,Logistic regression,age,4,other_parties,0.013919238334517947
+German Credit,Logistic regression,age,4,residence_since,0.018691218036661728
+German Credit,Logistic regression,age,4,property,0.04718590389923797
+German Credit,Logistic regression,age,4,other_payment_plans,0.030521165639101466
+German Credit,Logistic regression,age,4,housing,0.03189639498173524
+German Credit,Logistic regression,age,4,existing_credits,0.02495413147324742
+German Credit,Logistic regression,age,4,job,0.007598472702028136
+German Credit,Logistic regression,age,4,num_dependents,0.0034711317542438723
+German Credit,Logistic regression,age,4,own_telephone,0.013872956577794648
+German Credit,Logistic regression,age,4,foreign_worker,0.009757186069191237
+German Credit,Logistic regression,age,5,checking_account,0.09904761904761909
+German Credit,Logistic regression,age,5,duration_months,0.01983193277310925
+German Credit,Logistic regression,age,5,credit_history,0.07439775910364145
+German Credit,Logistic regression,age,5,purpose,0.016358543417366957
+German Credit,Logistic regression,age,5,credit_amount,0.021512605042016786
+German Credit,Logistic regression,age,5,savings,0.035518207282913196
+German Credit,Logistic regression,age,5,employment_since,0.0371428571428572
+German Credit,Logistic regression,age,5,installment_rate,0.026106442577030854
+German Credit,Logistic regression,age,5,other_parties,0.00957983193277311
+German Credit,Logistic regression,age,5,residence_since,0.028123249299719932
+German Credit,Logistic regression,age,5,property,0.019551820728291303
+German Credit,Logistic regression,age,5,other_payment_plans,0.022184873949579863
+German Credit,Logistic regression,age,5,housing,0.09484593837535014
+German Credit,Logistic regression,age,5,existing_credits,0.01988795518207277
+German Credit,Logistic regression,age,5,job,0.015126050420168036
+German Credit,Logistic regression,age,5,num_dependents,0.0
+German Credit,Logistic regression,age,5,own_telephone,0.035574229691876805
+German Credit,Logistic regression,age,5,foreign_worker,0.010924369747899143
+German Credit,Logistic regression,age,6,checking_account,0.0886477592014779
+German Credit,Logistic regression,age,6,duration_months,0.019950635682019248
+German Credit,Logistic regression,age,6,credit_history,0.0381145314270635
+German Credit,Logistic regression,age,6,purpose,0.02052965739921455
+German Credit,Logistic regression,age,6,credit_amount,0.020281283472267465
+German Credit,Logistic regression,age,6,savings,0.016363184774678286
+German Credit,Logistic regression,age,6,employment_since,0.02070972849625117
+German Credit,Logistic regression,age,6,installment_rate,0.028583181980471595
+German Credit,Logistic regression,age,6,other_parties,0.007241652307549029
+German Credit,Logistic regression,age,6,residence_since,0.015569940545491222
+German Credit,Logistic regression,age,6,property,0.034298886974339804
+German Credit,Logistic regression,age,6,other_payment_plans,0.008523882705412988
+German Credit,Logistic regression,age,6,housing,0.08355764603610744
+German Credit,Logistic regression,age,6,existing_credits,0.021822754156382386
+German Credit,Logistic regression,age,6,job,0.007971250717955947
+German Credit,Logistic regression,age,6,num_dependents,0.0036961145003802875
+German Credit,Logistic regression,age,6,own_telephone,0.04058119498905609
+German Credit,Logistic regression,age,6,foreign_worker,0.012629814185255873
+German Credit,Logistic regression,age,7,checking_account,0.11485610825233464
+German Credit,Logistic regression,age,7,duration_months,0.022508099866590404
+German Credit,Logistic regression,age,7,credit_history,0.05822374690299213
+German Credit,Logistic regression,age,7,purpose,0.04736992567181243
+German Credit,Logistic regression,age,7,credit_amount,0.010679118226288031
+German Credit,Logistic regression,age,7,savings,0.05526014865637503
+German Credit,Logistic regression,age,7,employment_since,0.041842957880693664
+German Credit,Logistic regression,age,7,installment_rate,0.04750968807572575
+German Credit,Logistic regression,age,7,other_parties,0.007648815195984993
+German Credit,Logistic regression,age,7,residence_since,0.018496283590623185
+German Credit,Logistic regression,age,7,property,0.014821167651356371
+German Credit,Logistic regression,age,7,other_payment_plans,0.015497744743027708
+German Credit,Logistic regression,age,7,housing,0.06259449844355498
+German Credit,Logistic regression,age,7,existing_credits,0.0075122292103424245
+German Credit,Logistic regression,age,7,job,0.00899561654278631
+German Credit,Logistic regression,age,7,num_dependents,0.01640937678673523
+German Credit,Logistic regression,age,7,own_telephone,0.0498602375960866
+German Credit,Logistic regression,age,7,foreign_worker,0.007515405628613148
+German Credit,Logistic regression,age,8,checking_account,0.08186900451051397
+German Credit,Logistic regression,age,8,duration_months,0.017047836859157582
+German Credit,Logistic regression,age,8,credit_history,0.03039514643288228
+German Credit,Logistic regression,age,8,purpose,0.027387078330474546
+German Credit,Logistic regression,age,8,credit_amount,0.010479003875230286
+German Credit,Logistic regression,age,8,savings,0.03389555936725748
+German Credit,Logistic regression,age,8,employment_since,0.030995489486055516
+German Credit,Logistic regression,age,8,installment_rate,0.016272790801092684
+German Credit,Logistic regression,age,8,other_parties,0.011520869068038887
+German Credit,Logistic regression,age,8,residence_since,0.011724159837367387
+German Credit,Logistic regression,age,8,property,0.015967854647099933
+German Credit,Logistic regression,age,8,other_payment_plans,0.01576456387777144
+German Credit,Logistic regression,age,8,housing,0.0823073502318786
+German Credit,Logistic regression,age,8,existing_credits,0.021399529890095925
+German Credit,Logistic regression,age,8,job,0.012330855727082157
+German Credit,Logistic regression,age,8,num_dependents,0.011387459500667052
+German Credit,Logistic regression,age,8,own_telephone,0.04419668381932531
+German Credit,Logistic regression,age,8,foreign_worker,0.011825805222031638
+German Credit,Logistic regression,age,9,checking_account,0.039831932773109244
+German Credit,Logistic regression,age,9,duration_months,0.03921568627450981
+German Credit,Logistic regression,age,9,credit_history,0.037422969187675105
+German Credit,Logistic regression,age,9,purpose,0.0187675070028011
+German Credit,Logistic regression,age,9,credit_amount,0.012492997198879552
+German Credit,Logistic regression,age,9,savings,0.02873949579831936
+German Credit,Logistic regression,age,9,employment_since,0.02901960784313733
+German Credit,Logistic regression,age,9,installment_rate,0.022801120448179224
+German Credit,Logistic regression,age,9,other_parties,0.006498599439775899
+German Credit,Logistic regression,age,9,residence_since,0.003977591036414596
+German Credit,Logistic regression,age,9,property,0.015966386554621827
+German Credit,Logistic regression,age,9,other_payment_plans,0.01624649859943981
+German Credit,Logistic regression,age,9,housing,0.048963585434173715
+German Credit,Logistic regression,age,9,existing_credits,0.017983193277310884
+German Credit,Logistic regression,age,9,job,0.010532212885154057
+German Credit,Logistic regression,age,9,num_dependents,0.0006722689075630228
+German Credit,Logistic regression,age,9,own_telephone,0.025826330532212914
+German Credit,Logistic regression,age,9,foreign_worker,0.005210084033613493
+German Credit,Naive Bayes,age,0,checking_account,0.027687506895084424
+German Credit,Naive Bayes,age,0,duration_months,0.014587634552646922
+German Credit,Naive Bayes,age,0,credit_history,0.0171171455138611
+German Credit,Naive Bayes,age,0,purpose,0.014524593781027873
+German Credit,Naive Bayes,age,0,credit_amount,0.02123528391987517
+German Credit,Naive Bayes,age,0,savings,0.019057225260437204
+German Credit,Naive Bayes,age,0,employment_since,0.017988684181494373
+German Credit,Naive Bayes,age,0,installment_rate,0.02192400434981323
+German Credit,Naive Bayes,age,0,other_parties,0.008136987596728184
+German Credit,Naive Bayes,age,0,residence_since,0.0033868654552331456
+German Credit,Naive Bayes,age,0,property,0.041838584104269425
+German Credit,Naive Bayes,age,0,other_payment_plans,0.01213534853666608
+German Credit,Naive Bayes,age,0,housing,0.016822429906542057
+German Credit,Naive Bayes,age,0,existing_credits,0.0065420560747663555
+German Credit,Naive Bayes,age,0,job,0.01291547808545177
+German Credit,Naive Bayes,age,0,num_dependents,0.005593292461899724
+German Credit,Naive Bayes,age,0,own_telephone,0.014173141479251694
+German Credit,Naive Bayes,age,0,foreign_worker,0.008059762651494851
+German Credit,Naive Bayes,age,1,checking_account,0.028899521531100425
+German Credit,Naive Bayes,age,1,duration_months,0.029778164419312782
+German Credit,Naive Bayes,age,1,credit_history,0.02292301000434973
+German Credit,Naive Bayes,age,1,purpose,0.032005219660722097
+German Credit,Naive Bayes,age,1,credit_amount,0.03062200956937803
+German Credit,Naive Bayes,age,1,savings,0.019286646367986028
+German Credit,Naive Bayes,age,1,employment_since,0.024010439321444053
+German Credit,Naive Bayes,age,1,installment_rate,0.014797738147020479
+German Credit,Naive Bayes,age,1,other_parties,0.006585471944323606
+German Credit,Naive Bayes,age,1,residence_since,0.008273162244454157
+German Credit,Naive Bayes,age,1,property,0.01673771204871687
+German Credit,Naive Bayes,age,1,other_payment_plans,0.014658547194432336
+German Credit,Naive Bayes,age,1,housing,0.017216180948238336
+German Credit,Naive Bayes,age,1,existing_credits,0.01399739016963899
+German Credit,Naive Bayes,age,1,job,0.03620704654197483
+German Credit,Naive Bayes,age,1,num_dependents,0.01719878207916482
+German Credit,Naive Bayes,age,1,own_telephone,0.0050369725967812085
+German Credit,Naive Bayes,age,1,foreign_worker,0.00842105263157895
+German Credit,Naive Bayes,age,2,checking_account,0.09260204081632646
+German Credit,Naive Bayes,age,2,duration_months,0.024489795918367353
+German Credit,Naive Bayes,age,2,credit_history,0.050680272108843474
+German Credit,Naive Bayes,age,2,purpose,0.028996598639455716
+German Credit,Naive Bayes,age,2,credit_amount,0.017261904761904735
+German Credit,Naive Bayes,age,2,savings,0.03363095238095233
+German Credit,Naive Bayes,age,2,employment_since,0.047321428571428494
+German Credit,Naive Bayes,age,2,installment_rate,0.009863945578231259
+German Credit,Naive Bayes,age,2,other_parties,0.009651360544217702
+German Credit,Naive Bayes,age,2,residence_since,0.002040816326530659
+German Credit,Naive Bayes,age,2,property,0.01500850340136054
+German Credit,Naive Bayes,age,2,other_payment_plans,0.013265306122449038
+German Credit,Naive Bayes,age,2,housing,0.06513605442176865
+German Credit,Naive Bayes,age,2,existing_credits,0.016411564625850285
+German Credit,Naive Bayes,age,2,job,0.009141156462585098
+German Credit,Naive Bayes,age,2,num_dependents,0.011394557823129203
+German Credit,Naive Bayes,age,2,own_telephone,0.0038690476190476387
+German Credit,Naive Bayes,age,2,foreign_worker,0.0093537414965986
+German Credit,Naive Bayes,age,3,checking_account,0.026775059410849577
+German Credit,Naive Bayes,age,3,duration_months,0.021022037578430873
+German Credit,Naive Bayes,age,3,credit_history,0.013661930895351403
+German Credit,Naive Bayes,age,3,purpose,0.027388829050623186
+German Credit,Naive Bayes,age,3,credit_amount,0.03230924415722079
+German Credit,Naive Bayes,age,3,savings,0.01307038689712946
+German Credit,Naive Bayes,age,3,employment_since,0.03280333726556225
+German Credit,Naive Bayes,age,3,installment_rate,0.008874869638063998
+German Credit,Naive Bayes,age,3,other_parties,0.00830555128139373
+German Credit,Naive Bayes,age,3,residence_since,0.00545041117436873
+German Credit,Naive Bayes,age,3,property,0.0211519720982715
+German Credit,Naive Bayes,age,3,other_payment_plans,0.0196679831085124
+German Credit,Naive Bayes,age,3,housing,0.024873912225812533
+German Credit,Naive Bayes,age,3,existing_credits,0.026516900035902957
+German Credit,Naive Bayes,age,3,job,0.011232497307278044
+German Credit,Naive Bayes,age,3,num_dependents,0.007310526405771844
+German Credit,Naive Bayes,age,3,own_telephone,0.004916995777128108
+German Credit,Naive Bayes,age,3,foreign_worker,0.00651724196884994
+German Credit,Naive Bayes,age,4,checking_account,0.04142878394684213
+German Credit,Naive Bayes,age,4,duration_months,0.05439263458900141
+German Credit,Naive Bayes,age,4,credit_history,0.027296318947420673
+German Credit,Naive Bayes,age,4,purpose,0.022651614076265713
+German Credit,Naive Bayes,age,4,credit_amount,0.020965635795632997
+German Credit,Naive Bayes,age,4,savings,0.027412023339228774
+German Credit,Naive Bayes,age,4,employment_since,0.010844807352187657
+German Credit,Naive Bayes,age,4,installment_rate,0.007431527793847825
+German Credit,Naive Bayes,age,4,other_parties,0.011570439180812886
+German Credit,Naive Bayes,age,4,residence_since,0.0
+German Credit,Naive Bayes,age,4,property,0.01848956181093898
+German Credit,Naive Bayes,age,4,other_payment_plans,0.007241442007305932
+German Credit,Naive Bayes,age,4,housing,0.02020529264946531
+German Credit,Naive Bayes,age,4,existing_credits,0.01246301591761847
+German Credit,Naive Bayes,age,4,job,0.015720921006958755
+German Credit,Naive Bayes,age,4,num_dependents,0.01254896775153309
+German Credit,Naive Bayes,age,4,own_telephone,0.0025041736227044975
+German Credit,Naive Bayes,age,4,foreign_worker,0.010246450354551318
+German Credit,Naive Bayes,age,5,checking_account,0.05675070028011202
+German Credit,Naive Bayes,age,5,duration_months,0.029187675070028018
+German Credit,Naive Bayes,age,5,credit_history,0.02123249299719888
+German Credit,Naive Bayes,age,5,purpose,0.016358543417366957
+German Credit,Naive Bayes,age,5,credit_amount,0.027058823529411802
+German Credit,Naive Bayes,age,5,savings,0.02492997198879552
+German Credit,Naive Bayes,age,5,employment_since,0.021176470588235276
+German Credit,Naive Bayes,age,5,installment_rate,0.011540616246498592
+German Credit,Naive Bayes,age,5,other_parties,0.014789915966386536
+German Credit,Naive Bayes,age,5,residence_since,0.015238095238095217
+German Credit,Naive Bayes,age,5,property,0.034621848739495795
+German Credit,Naive Bayes,age,5,other_payment_plans,0.014509803921568643
+German Credit,Naive Bayes,age,5,housing,0.028123249299719887
+German Credit,Naive Bayes,age,5,existing_credits,0.02162464985994399
+German Credit,Naive Bayes,age,5,job,0.015294117647058837
+German Credit,Naive Bayes,age,5,num_dependents,0.002408963585434165
+German Credit,Naive Bayes,age,5,own_telephone,0.019271708683473367
+German Credit,Naive Bayes,age,5,foreign_worker,0.013613445378151257
+German Credit,Naive Bayes,age,6,checking_account,0.13004548347537215
+German Credit,Naive Bayes,age,6,duration_months,0.05100048122448344
+German Credit,Naive Bayes,age,6,credit_history,0.07134541051553112
+German Credit,Naive Bayes,age,6,purpose,0.05797513156056441
+German Credit,Naive Bayes,age,6,credit_amount,0.05185426659836383
+German Credit,Naive Bayes,age,6,savings,0.04354771107902945
+German Credit,Naive Bayes,age,6,employment_since,0.07474813331470528
+German Credit,Naive Bayes,age,6,installment_rate,0.032260668436330873
+German Credit,Naive Bayes,age,6,other_parties,0.0057001816234340755
+German Credit,Naive Bayes,age,6,residence_since,0.011881587730327981
+German Credit,Naive Bayes,age,6,property,0.012122199972057934
+German Credit,Naive Bayes,age,6,other_payment_plans,0.038336515624272316
+German Credit,Naive Bayes,age,6,housing,0.08801751036184974
+German Credit,Naive Bayes,age,6,existing_credits,0.037498253620826136
+German Credit,Naive Bayes,age,6,job,0.0076328412424905515
+German Credit,Naive Bayes,age,6,num_dependents,0.013663670656172845
+German Credit,Naive Bayes,age,6,own_telephone,0.031467424207143824
+German Credit,Naive Bayes,age,6,foreign_worker,0.007463636504757931
+German Credit,Naive Bayes,age,7,checking_account,0.10998030620672132
+German Credit,Naive Bayes,age,7,duration_months,0.030185502827012257
+German Credit,Naive Bayes,age,7,credit_history,0.0552633250746458
+German Credit,Naive Bayes,age,7,purpose,0.06610761705101324
+German Credit,Naive Bayes,age,7,credit_amount,0.03180229972682801
+German Credit,Naive Bayes,age,7,savings,0.02874658535035892
+German Credit,Naive Bayes,age,7,employment_since,0.044174448891430004
+German Credit,Naive Bayes,age,7,installment_rate,0.040902738072549384
+German Credit,Naive Bayes,age,7,other_parties,0.006267073248205313
+German Credit,Naive Bayes,age,7,residence_since,0.00815386570103549
+German Credit,Naive Bayes,age,7,property,0.027288609364081052
+German Credit,Naive Bayes,age,7,other_payment_plans,0.016441140969442845
+German Credit,Naive Bayes,age,7,housing,0.05353535353535351
+German Credit,Naive Bayes,age,7,existing_credits,0.052928657645638755
+German Credit,Naive Bayes,age,7,job,0.006263896829934579
+German Credit,Naive Bayes,age,7,num_dependents,0.01785464709993011
+German Credit,Naive Bayes,age,7,own_telephone,0.011622514452703115
+German Credit,Naive Bayes,age,7,foreign_worker,0.006737183152277493
+German Credit,Naive Bayes,age,8,checking_account,0.028603646528174875
+German Credit,Naive Bayes,age,8,duration_months,0.022031637125976767
+German Credit,Naive Bayes,age,8,credit_history,0.024830061622514478
+German Credit,Naive Bayes,age,8,purpose,0.031230544438091624
+German Credit,Naive Bayes,age,8,credit_amount,0.033860618766279146
+German Credit,Naive Bayes,age,8,savings,0.020249666476081618
+German Credit,Naive Bayes,age,8,employment_since,0.014684581665713747
+German Credit,Naive Bayes,age,8,installment_rate,0.014960930055269706
+German Credit,Naive Bayes,age,8,other_parties,0.009500667047836841
+German Credit,Naive Bayes,age,8,residence_since,0.021968108760561635
+German Credit,Naive Bayes,age,8,property,0.04252271139063594
+German Credit,Naive Bayes,age,8,other_payment_plans,0.008690680388793625
+German Credit,Naive Bayes,age,8,housing,0.01798488024903122
+German Credit,Naive Bayes,age,8,existing_credits,0.0033352391842957907
+German Credit,Naive Bayes,age,8,job,0.024696652055142643
+German Credit,Naive Bayes,age,8,num_dependents,0.007378819642970602
+German Credit,Naive Bayes,age,8,own_telephone,0.0075122292103424245
+German Credit,Naive Bayes,age,8,foreign_worker,0.009669017216187037
+German Credit,Naive Bayes,age,9,checking_account,0.01394957983193278
+German Credit,Naive Bayes,age,9,duration_months,0.03473389355742296
+German Credit,Naive Bayes,age,9,credit_history,0.015742296918767495
+German Credit,Naive Bayes,age,9,purpose,0.013557422969187693
+German Credit,Naive Bayes,age,9,credit_amount,0.020896358543417336
+German Credit,Naive Bayes,age,9,savings,0.017198879551820746
+German Credit,Naive Bayes,age,9,employment_since,0.01131652661064425
+German Credit,Naive Bayes,age,9,installment_rate,0.01820728291316529
+German Credit,Naive Bayes,age,9,other_parties,0.02504201680672268
+German Credit,Naive Bayes,age,9,residence_since,0.0010084033613445343
+German Credit,Naive Bayes,age,9,property,0.043585434173669446
+German Credit,Naive Bayes,age,9,other_payment_plans,0.02453781512605042
+German Credit,Naive Bayes,age,9,housing,0.015686274509803956
+German Credit,Naive Bayes,age,9,existing_credits,0.011204481792717057
+German Credit,Naive Bayes,age,9,job,0.0294677871148459
+German Credit,Naive Bayes,age,9,num_dependents,0.008123249299719882
+German Credit,Naive Bayes,age,9,own_telephone,0.007394957983193262
+German Credit,Naive Bayes,age,9,foreign_worker,0.007507002801120421
