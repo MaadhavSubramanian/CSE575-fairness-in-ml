@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+
+# LaTeX build files
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+
+# Kept out of the public repo
+report/main.pdf
+report/asuid.tex
